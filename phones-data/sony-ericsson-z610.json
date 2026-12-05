@@ -1,0 +1,67 @@
+{
+  "slug": "sony-ericsson-z610",
+  "brand": "Sony Ericsson",
+  "name": "Z610",
+  "status": "published",
+  "announced": "",
+  "released": "",
+  "price": {},
+  "images": [
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2007_Sony_Ericsson_Z610i_Airy_Blue_panel.jpg/500px-2007_Sony_Ericsson_Z610i_Airy_Blue_panel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2007_Sony_Ericsson_Z610i_Airy_Blue_panel.jpg/250px-2007_Sony_Ericsson_Z610i_Airy_Blue_panel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Sony Ericsson Z610",
+      "credit": "Solomon203, CC BY-SA 3.0 via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2007_Sony_Ericsson_Z610i_Airy_Blue_panel.jpg",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "specs": {
+    "Network": {
+      "Technology": "GSM 900 / 1800 / 1900, UMTS 2100"
+    },
+    "Body": {
+      "Form factor": "Clamshell",
+      "Dimensions": "94.5 × 49 × 20 mm",
+      "Weight": "110 g"
+    },
+    "Memory": {
+      "Storage": "16 MB",
+      "Card slot": "Memory Stick Micro (M2), up to 2 GB"
+    },
+    "Display": {
+      "Display": "2.0 in TFD, 176 × 220 pixels, 262K colors"
+    },
+    "Cameras": {
+      "Rear camera": "2 megapixels",
+      "Front camera": "VGA, for video calls"
+    },
+    "Battery": {
+      "Battery": "950 mAh Li-ion (BST-33)"
+    },
+    "Connectivity": {
+      "Connectivity": "Bluetooth 2.0 with A2DP, USB 2.0"
+    }
+  },
+  "key": {
+    "display_in": 2.0,
+    "battery_mah": 950,
+    "five_g": false,
+    "nfc": false,
+    "weight_g": 110
+  },
+  "sources": [
+    {
+      "name": "Wikipedia: Sony Ericsson Z610",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_Z610"
+    }
+  ],
+  "attribution": "Specification data adapted from the Wikipedia article \"Sony Ericsson Z610\" (CC BY-SA 4.0), with changes: formatting cleaned and summarised.",
+  "variants_note": false,
+  "wikipedia": {
+    "title": "Sony Ericsson Z610",
+    "revid": 1389693182
+  },
+  "updated": "2026-12-05",
+  "auto": true
+}
