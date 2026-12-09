@@ -1,0 +1,86 @@
+{
+  "slug": "oppo-n3",
+  "brand": "OPPO",
+  "name": "N3",
+  "status": "published",
+  "announced": "2014-10-29",
+  "released": "2014-10-29",
+  "price": {},
+  "images": [],
+  "specs": {
+    "Launch": {
+      "Announced / released": "2014-10-29",
+      "Series": "Oppo N Series",
+      "Predecessor": "Oppo N1"
+    },
+    "Network": {
+      "SIM": "Dual nano-SIM"
+    },
+    "Body": {
+      "Form factor": "Slate",
+      "Dimensions": "161.2 mm H, 77.0 mm W, 9.9 mm D",
+      "Weight": "192 g"
+    },
+    "Platform": {
+      "Operating system": "Original & Current: Android 4.4.4 with ColorOS 2",
+      "Chipset": "Qualcomm MSM8974AA Snapdragon 801 (28 nm TSMC, 28HPM)",
+      "CPU": "Quad-core 2.3 GHz Krait 400",
+      "GPU": "Adreno 330 (450 MHz)"
+    },
+    "Memory": {
+      "RAM": "2 GB RAM (LPDDR3)",
+      "Storage": "32 GB Storage (eMMC 5.0)",
+      "Card slot": "microSDXC (uses shared SIM slot), expandable up to 128 GB"
+    },
+    "Display": {
+      "Display": "5.50 in, 1080 x 1920 px resolution, 16:9 ratio (~403 ppi density), IPS LCD, 60Hz, Corning Gorilla Glass 3"
+    },
+    "Cameras": {
+      "Rear camera": "OmniVision OV16825; 16 Megapixel, MP, 1/2.3\", 1.34Micrometre, µm, AF, Dual-LED flash, High dynamic range, HDR, Schneider Kreuznach certified optics, auto Panorama (motorized rotation), 1080p@60Frame rate, fps, 720p@120Frame rate, fps",
+      "Front camera": "Motorized rotating pop-up main camera module"
+    },
+    "Sound": {
+      "Sound": "Loudspeaker, 3.5 mm auxiliary (headphone jack)"
+    },
+    "Battery": {
+      "Battery": "3000 mAh lithium-polymer, non-removable",
+      "Charging": "20W VOOC Flash Charging"
+    },
+    "Connectivity": {
+      "Connectivity": "Bluetooth 4.0 (A2DP), Wi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct, DLNA, hotspot, GPS, A-GPS, GLONASS, NFC"
+    }
+  },
+  "key": {
+    "display_in": 5.5,
+    "display_type": "IPS LCD",
+    "refresh_hz": 60,
+    "chipset": "Qualcomm MSM8974AA Snapdragon 801",
+    "ram_gb": [
+      2
+    ],
+    "storage_gb": [
+      32
+    ],
+    "battery_mah": 3000,
+    "wired_w": 20,
+    "os": "Android 4.4",
+    "nfc": true,
+    "weight_g": 192,
+    "thickness_mm": 9.9,
+    "year": 2014
+  },
+  "sources": [
+    {
+      "name": "Wikipedia: Oppo N3",
+      "url": "https://en.wikipedia.org/wiki/Oppo_N3"
+    }
+  ],
+  "attribution": "Specification data adapted from the Wikipedia article \"Oppo N3\" (CC BY-SA 4.0), with changes: formatting cleaned and summarised.",
+  "variants_note": false,
+  "wikipedia": {
+    "title": "Oppo N3",
+    "revid": 1390422022
+  },
+  "updated": "2026-12-09",
+  "auto": true
+}

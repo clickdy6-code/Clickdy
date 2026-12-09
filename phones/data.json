@@ -20192,6 +20192,39 @@
     }
   },
   {
+    "s": "oppo-r15",
+    "b": "OPPO",
+    "bs": "oppo",
+    "n": "R15",
+    "i": "",
+    "y": 2018,
+    "d": "2018-03-31",
+    "sc": 45,
+    "sub": [
+      63,
+      null,
+      52,
+      30,
+      12
+    ],
+    "p": null,
+    "pk": null,
+    "k": {
+      "display_in": 6.28,
+      "display_type": "AMOLED",
+      "refresh_hz": 60,
+      "chipset": "R15:",
+      "ram": 8,
+      "sto": 128,
+      "battery_mah": 3450,
+      "wired_w": 20,
+      "weight_g": 175,
+      "thickness_mm": 7.4,
+      "nfc": true,
+      "os": "Android 8.1"
+    }
+  },
+  {
     "s": "huawei-y6",
     "b": "Huawei",
     "bs": "huawei",
@@ -25362,6 +25395,39 @@
       "battery_mah": 3900,
       "weight_g": 176,
       "thickness_mm": 11.2,
+      "os": "Android 4.4"
+    }
+  },
+  {
+    "s": "oppo-n3",
+    "b": "OPPO",
+    "bs": "oppo",
+    "n": "N3",
+    "i": "",
+    "y": 2014,
+    "d": "2014-10-29",
+    "sc": 22,
+    "sub": [
+      20,
+      null,
+      33,
+      21,
+      12
+    ],
+    "p": null,
+    "pk": null,
+    "k": {
+      "display_in": 5.5,
+      "display_type": "IPS LCD",
+      "refresh_hz": 60,
+      "chipset": "Qualcomm MSM8974AA Snapdragon 801",
+      "ram": 2,
+      "sto": 32,
+      "battery_mah": 3000,
+      "wired_w": 20,
+      "weight_g": 192,
+      "thickness_mm": 9.9,
+      "nfc": true,
       "os": "Android 4.4"
     }
   },
