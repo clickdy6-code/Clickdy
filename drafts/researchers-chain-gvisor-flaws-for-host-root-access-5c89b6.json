@@ -1,0 +1,20 @@
+{
+  "slug": "researchers-chain-gvisor-flaws-for-host-root-access-5c89b6",
+  "title": "Researchers Chain gVisor Flaws for Host Root Access",
+  "excerpt": "Security researchers discovered four vulnerabilities in Google's gVisor sandbox that allowed container escapes and host root access.",
+  "category": "Cybersecurity",
+  "tags": [
+    "gVisor",
+    "Google",
+    "Vulnerabilities",
+    "Container Security",
+    "Sandbox"
+  ],
+  "body_html": "<p>Security researchers at vulnerability discovery platform Xint have detailed a technique involving four flaws in gVisor, an open-source sandbox created by Google designed to run untrusted code. By chaining these vulnerabilities together, a malicious container image was able to break out of its sandbox and execute code with root privileges on the underlying host machine.</p><p>According to the findings, the container escape was successful even when using gVisor's default configuration. The final patch addressing these security issues was released by maintainers last week.</p><p>Operators who manage untrusted containers using gVisor are advised to ensure their systems are updated with the latest fixes to protect against potential host compromise.</p>",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+  "source_published": "2026-12-09T12:40:00+00:00",
+  "created_at": "2026-12-09T13:52:00.770695+00:00",
+  "status": "draft",
+  "flags": []
+}
