@@ -1,0 +1,19 @@
+{
+  "slug": "redis-discloses-security-breach-exposing-database-backups-2dd4c3",
+  "title": "Redis Discloses Security Breach Exposing Database Backups",
+  "excerpt": "Redis suffered a security breach where unauthorized parties accessed development infrastructure and customer database backups.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Redis",
+    "Security Breach",
+    "Cybersecurity",
+    "Data Leak"
+  ],
+  "body_html": "<p>Redis has reported a security incident involving unauthorized access to its development and software release infrastructure.</p><p>According to the disclosure, the security breach resulted in the exposure of customer database backups. The unauthorized actors were able to access these sensitive materials through the compromised development environment.</p><p>Redis is currently addressing the incident and evaluating the full scope of the breach affecting its systems and the exposed data.</p>",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "source_published": "2026-12-17T19:24:00+00:00",
+  "created_at": "2026-12-17T20:07:32.370436+00:00",
+  "status": "draft",
+  "flags": []
+}
