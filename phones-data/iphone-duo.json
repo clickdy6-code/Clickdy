@@ -13,7 +13,8 @@
       "Series": "iPhone"
     },
     "Network": {
-      "Technology": "2G GSM/EDGE, 3G UMTS/HSPA+, 4G LTE, 5G NR/5G-A"
+      "Technology": "2G GSM/EDGE, 3G UMTS/HSPA+, 4G LTE, 5G NR/5G-A",
+      "SIM": "2x eSIM"
     },
     "Body": {
       "Form factor": "Foldable (book-style)",
@@ -28,11 +29,11 @@
       "GPU": "7-core GPU"
     },
     "Memory": {
-      "RAM": "12 GB RAM",
+      "RAM": "12 GB LPDDR5X",
       "Storage": "256 GB, 512 GB, 1 TB or 2 TB NVMe"
     },
     "Display": {
-      "Display": "Foldable 7.6-inch Super Retina XDR inner display, nano-texture finish; 5.4-inch outer display"
+      "Display": "Foldable 7.6-inch Super Retina XDR OLED inner display, 1878 × 2670 resolution (430 ppi), Nano-texture finish"
     },
     "Cameras": {
       "Rear camera": "48 MP Fusion Main camera; 48 MP Fusion Ultra Wide; 2x optical-quality telephoto; 4K 120 fps video; 4K Dolby Vision HDR",
@@ -50,7 +51,7 @@
     }
   },
   "key": {
-    "display_type": "Super Retina XDR",
+    "display_type": "Super Retina XDR OLED",
     "chipset": "Apple A20 Pro",
     "ram_gb": [
       12
@@ -74,6 +75,7 @@
     "nfc": true,
     "wifi": "Wi-Fi 7",
     "usb": "USB-C",
+    "esim": true,
     "weight_g": 254,
     "year": 2026
   },
@@ -87,8 +89,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "IPhone Duo",
-    "revid": 1383495935
+    "revid": 1392223257
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

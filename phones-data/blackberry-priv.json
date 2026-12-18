@@ -21,6 +21,9 @@
       "Announced / released": "2015-11-06",
       "Predecessor": "BlackBerry Passport"
     },
+    "Network": {
+      "SIM": "nanoSIM"
+    },
     "Body": {
       "Form factor": "Slider",
       "Dimensions": "H 147 mm, H 184 mm (opened), W 77.2 mm, D 9.4 mm",
@@ -33,8 +36,8 @@
       "GPU": "Adreno 418"
     },
     "Memory": {
-      "RAM": "3 GB",
-      "Storage": "32 GB",
+      "RAM": "3 GB LPDDR3-1866",
+      "Storage": "32 GB eMMC 5.0",
       "Card slot": "Up to 2TB microSDXC"
     },
     "Display": {
@@ -45,7 +48,8 @@
       "Front camera": "5 megapixels, 720p video capture"
     },
     "Battery": {
-      "Battery": "3410 mAh Li-Po non-removable battery, Qi wireless charging supported on (STV100-1),(STV100-2) and (STV100-5)"
+      "Battery": "3410 mAh Li-Po non-removable battery",
+      "Charging": "Qualcomm Quick Charge at up to 18 W, Qi wireless charging supported on (STV100-1), (STV100-2) and (STV100-5)"
     }
   },
   "key": {
@@ -59,6 +63,7 @@
       32
     ],
     "battery_mah": 3410,
+    "wired_w": 18,
     "os": "Android 5.1",
     "weight_g": 192,
     "thickness_mm": 77.2,
@@ -74,8 +79,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "BlackBerry Priv",
-    "revid": 1380267263
+    "revid": 1391923134
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

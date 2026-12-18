@@ -8,26 +8,40 @@
   "price": {},
   "images": [],
   "specs": {
+    "Launch": {
+      "Announced / released": "2018",
+      "Series": "Exodus"
+    },
     "Network": {
       "Technology": "4G LTE"
     },
     "Platform": {
-      "Operating system": "Android O.",
-      "CPU": "Qualcomm® Snapdragon™ 845"
+      "Operating system": "Android 8 Oreo",
+      "CPU": "Qualcomm Snapdragon 845"
     },
     "Memory": {
-      "RAM": "6GB - DDR4x RAM",
-      "Storage": "128GB - UFS2.1 Storage"
+      "RAM": "6 GB RAM",
+      "Storage": "128 GB"
+    },
+    "Display": {
+      "Display": "6 in"
+    },
+    "Battery": {
+      "Battery": "3,500 mAh"
     }
   },
   "key": {
+    "display_in": 6.0,
     "ram_gb": [
       6
     ],
     "storage_gb": [
       128
     ],
-    "five_g": false
+    "battery_mah": 3500,
+    "os": "Android 8",
+    "five_g": false,
+    "year": 2018
   },
   "sources": [
     {
@@ -39,8 +53,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "HTC Exodus",
-    "revid": 1361473278
+    "revid": 1389372200
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

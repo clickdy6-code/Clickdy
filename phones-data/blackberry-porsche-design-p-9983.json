@@ -6,7 +6,16 @@
   "announced": "",
   "released": "",
   "price": {},
-  "images": [],
+  "images": [
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/BlackBerry_Porsche_Design_P%279983%2C_front.jpg/500px-BlackBerry_Porsche_Design_P%279983%2C_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/BlackBerry_Porsche_Design_P%279983%2C_front.jpg/250px-BlackBerry_Porsche_Design_P%279983%2C_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "BlackBerry Porsche Design P'9983",
+      "credit": "Vojta Dalekorej (WhiteRabbitCZ), CC BY 2.0 via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BlackBerry_Porsche_Design_P%279983,_front.jpg",
+      "license": "CC BY 2.0"
+    }
+  ],
   "specs": {
     "Launch": {
       "Predecessor": "BlackBerry Porsche Design P'9982"
@@ -65,8 +74,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "BlackBerry Porsche Design P'9983",
-    "revid": 1361472762
+    "revid": 1390309336
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

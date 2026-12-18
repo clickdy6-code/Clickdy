@@ -3,96 +3,90 @@
   "brand": "Asus",
   "name": "ZenFone 5",
   "status": "published",
-  "announced": "",
-  "released": "",
+  "announced": "2018-08-06",
+  "released": "2018-08-06",
   "price": {},
-  "images": [
-    {
-      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Asus_zenfone_5_Front.JPG/500px-Asus_zenfone_5_Front.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Asus_zenfone_5_Front.JPG/250px-Asus_zenfone_5_Front.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "alt": "Asus ZenFone 5",
-      "credit": "Nandhinikandhasamy, CC BY-SA 4.0 via Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Asus_zenfone_5_Front.JPG",
-      "license": "CC BY-SA 4.0"
-    }
-  ],
+  "images": [],
   "specs": {
     "Launch": {
-      "Announced / released": "A500CG: 2014-04, A500KL: 2014-07, A502CG (Lite): 2014-11",
-      "Discontinued": "Yes",
-      "Series": "Asus ZenFone",
-      "Predecessor": "Asus ZenFone 4",
-      "Successor": "Asus ZenFone 2"
+      "Announced / released": "2018-08-06",
+      "Series": "Asus Zenfone",
+      "Predecessor": "Asus ZenFone 4 (2017) , Asus ZenFone 4 Pro",
+      "Successor": "Asus ZenFone 6/6Z"
     },
     "Network": {
-      "Technology": "GSM, HSPA (A500CG / A502CG), GSM, HSPA, LTE (A500KL)",
-      "SIM": "Dual SIM (Micro-SIM, dual stand-by), (A500KL is also available in Single Micro-SIM)"
+      "Technology": "2G, 3G, and 4G"
     },
     "Body": {
       "Form factor": "Slate",
-      "Dimensions": "A500CG / A500KL: 148.2 × 72.8 × 10.3 mm, A502CG: 148.2 × 72.8 × 10.8 mm",
-      "Weight": "A500CG / A500KL: 145 g, A502CG: 160 g"
+      "Dimensions": "153 mm H , 75.7 mm W , 5: 7.7 mm D , 5Z: 7.9 mm D",
+      "Weight": "165 g"
     },
     "Platform": {
-      "Operating system": "A500CG: Android 4.3 (Jelly Bean), upgradable to 5.0.2 (Lollipop), A500KL: Android 4.4.2 (KitKat), upgradable to 5.0.2 (Lollipop), A502CG: Android 4.4.2 (KitKat)",
-      "Chipset": "A500CG: Intel Atom Z2580, A500KL: Qualcomm MSM8926 Snapdragon 400, A502CG: Intel Atom Z2520",
-      "CPU": "A500CG: Dual-core 2.0 GHz, A500KL: Quad-core 1.2 GHz Cortex-A7, A502CG: Dual-core 1.2 GHz",
-      "GPU": "A500CG / A502CG: PowerVR SGX544MP2, A500KL: Adreno 305"
+      "Operating system": "Android 8.1 (Oreo) with Asus ZenUI 5.0",
+      "Chipset": "Snapdragon 636",
+      "CPU": "5: Octa-core (4x1.8 GHz + 4x1.6 GHz) Kryo , 5Z: Octa-core (4×2.7 GHz + 4×1.7 GHz) Kryo",
+      "GPU": "5: Adreno 509 , 5Z: Adreno 630"
     },
     "Memory": {
-      "RAM": "A500CG: 2 GB RAM, A500KL: 1 GB / 2 GB RAM, A502CG: 1 GB RAM",
-      "Storage": "A500CG / A500KL: 8 GB / 16 GB / 32 GB eMMC 4.5, A502CG: 8 GB eMMC 4.5",
-      "Card slot": "microSDXC (dedicated slot)"
+      "RAM": "5: 4 or 6 GB LPDDR4 RAM , 5Z: 4, 6 or 8 GB RAM",
+      "Storage": "5: 64 GB eMCP , 5Z: 64, 128, or 256 GB UFS 2.1"
     },
     "Display": {
-      "Display": "A500CG / A500KL: 5.0 in (127 mm) IPS LCD, 720 x 1280 pixels, 16:9 ratio (~294 ppi density), Corning Gorilla Glass 3, A502CG: 5.0 in (127 mm) IPS LCD, 540 x 960 pixels, 16:9 ratio (~220 ppi density), Oleophobic coating"
+      "Display": "6.2 inches, Full HD+ (2246×1080 pixel), IPS Corning Gorilla Glass"
     },
     "Cameras": {
-      "Rear camera": "A500CG / A500KL: 8 MP, f/2.0, AF, LED flash, panorama (1080p@30fps video), A502CG: 8 MP, AF, LED flash, panorama (720p@30fps video)",
-      "Front camera": "A500CG / A500KL: 2 MP, f/2.4, A502CG: VGA"
+      "Rear camera": "1080p Dual 12 MP + 8 MP, Asus TriTech autofocus, 2160p, 4K UHD 3840×2160 video",
+      "Front camera": "8 MP"
     },
     "Battery": {
-      "Battery": "A500CG / A500KL: Non-removable Li-Po 2110 mAh, A502CG: Non-removable Li-Po 2500 mAh"
+      "Battery": "3,300 mAh Li-Ion",
+      "Charging": "5: 10W, 5Z: 18W fast charging"
+    },
+    "Connectivity": {
+      "Connectivity": "Bluetooth 5.0, GPS, GLONASS, BeiDou and Galileo, USB-C, FM radio"
     }
   },
   "key": {
-    "display_in": 5.0,
-    "display_type": "IPS LCD",
-    "chipset": "A500CG: Intel Atom Z2580",
+    "display_in": 6.2,
+    "display_type": "IPS",
+    "chipset": "Snapdragon 636",
     "ram_gb": [
-      1,
-      2
+      6,
+      8
     ],
     "storage_gb": [
-      8,
-      16,
-      32
+      64,
+      256
     ],
-    "main_mp": 8,
+    "main_mp": 12,
     "cameras": 2,
     "ois": false,
     "telephoto": false,
-    "video": "1080p@30fps",
-    "front_mp": 2,
-    "battery_mah": 2110,
-    "os": "Android 4.3",
+    "video": "1080p",
+    "front_mp": 8,
+    "battery_mah": 3300,
+    "wired_w": 18,
+    "os": "Android 8.1",
     "five_g": false,
-    "dual_sim": true,
-    "weight_g": 145,
-    "year": 2014
+    "nfc": false,
+    "usb": "USB-C",
+    "weight_g": 165,
+    "thickness_mm": 7.7,
+    "year": 2018
   },
   "sources": [
     {
-      "name": "Wikipedia: Asus ZenFone 5",
-      "url": "https://en.wikipedia.org/wiki/Asus_ZenFone_5"
+      "name": "Wikipedia: Asus ZenFone 5 (2018)",
+      "url": "https://en.wikipedia.org/wiki/Asus_ZenFone_5_%282018%29"
     }
   ],
-  "attribution": "Specification data adapted from the Wikipedia article \"Asus ZenFone 5\" (CC BY-SA 4.0), with changes: formatting cleaned and summarised.",
+  "attribution": "Specification data adapted from the Wikipedia article \"Asus ZenFone 5 (2018)\" (CC BY-SA 4.0), with changes: formatting cleaned and summarised.",
   "variants_note": false,
   "wikipedia": {
-    "title": "Asus ZenFone 5",
-    "revid": 1382283784
+    "title": "Asus ZenFone 5 (2018)",
+    "revid": 1364591051
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

@@ -32,7 +32,7 @@
     },
     "Platform": {
       "Operating system": "APOXI, Java MIDP 2.0",
-      "CPU": "208 MHz Infineon S-Gold 2 PMB8876, ARM9"
+      "CPU": "208 MHz Infineon S-Gold 2 PMB8876, ARM926EJ-S"
     },
     "Memory": {
       "RAM": "32 MB SDRAM",
@@ -71,8 +71,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "LG Shine",
-    "revid": 1375741204
+    "revid": 1384428169
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

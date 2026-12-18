@@ -6,7 +6,16 @@
   "announced": "2025-09-23",
   "released": "2025-09-23",
   "price": {},
-  "images": [],
+  "images": [
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Moto_G06.jpg/500px-Moto_G06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Moto_G06.jpg/250px-Moto_G06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Motorola Moto G06",
+      "credit": "Vitorperrut555, CC0 via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moto_G06.jpg",
+      "license": "CC0"
+    }
+  ],
   "specs": {
     "Launch": {
       "Announced / released": "2025-09-23",
@@ -74,8 +83,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Moto G06",
-    "revid": 1377113432
+    "revid": 1389145230
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

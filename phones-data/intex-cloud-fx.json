@@ -20,27 +20,32 @@
       "Operating system": "Firefox OS"
     },
     "Memory": {
-      "RAM": "128 MiB"
+      "RAM": "128 MB",
+      "Storage": "256 MB (expandable up to 4 GB)"
     },
     "Display": {
-      "Display": "3.5-inch screen (diagonally) , 320×480 pixel resolution at 163 ppi , 2:3 aspect ratio , 18-bit (262,144-color) LCD"
+      "Display": "3.5-inch screen (diagonally) , 320×480 pixel resolution at 163 ppi , LCD"
     },
     "Cameras": {
-      "Rear camera": "2.0 MP with geotagging"
+      "Rear camera": "2.0 MP"
     },
     "Sound": {
-      "Sound": "Two speakers , TRRS headphone jack, 20 Hz to 20 kHz frequency response (internal, headset) , Microphone"
+      "Sound": "3.5 mm headphone jack"
     },
     "Battery": {
-      "Battery": "Built-in rechargeable 3.7 V 1 Ah"
+      "Battery": "1250 mAh"
     }
   },
   "key": {
     "display_type": "LCD",
+    "storage_gb": [
+      4
+    ],
     "main_mp": 2,
     "cameras": 1,
     "ois": false,
     "telephoto": false,
+    "battery_mah": 1250,
     "weight_g": 104,
     "thickness_mm": 11.8,
     "year": 2014
@@ -55,8 +60,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Intex Cloud FX",
-    "revid": 1370510965
+    "revid": 1388477216
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

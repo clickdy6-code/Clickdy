@@ -6,7 +6,16 @@
   "announced": "",
   "released": "",
   "price": {},
-  "images": [],
+  "images": [
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Motorola_i58sr.jpg/500px-Motorola_i58sr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Motorola_i58sr.jpg/250px-Motorola_i58sr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Motorola i58sr",
+      "credit": "Sign My Guestbook!·Sumsum2010·Talk, CC BY-SA 3.0 via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Motorola_i58sr.jpg",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
   "specs": {
     "Launch": {
       "Announced / released": "2002"
@@ -40,8 +49,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Motorola i58sr",
-    "revid": 1374388863
+    "revid": 1387611802
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

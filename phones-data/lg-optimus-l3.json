@@ -31,7 +31,7 @@
       "Weight": "110 g"
     },
     "Platform": {
-      "Operating system": "Android v2.3 Gingerbread",
+      "Operating system": "Android 2.3.6 Gingerbread, Unofficial: CyanogenMod 9",
       "CPU": "Qualcomm Snapdragon MSM7225A, 800MHz",
       "GPU": "Adreno 200"
     },
@@ -61,6 +61,7 @@
     "ois": false,
     "telephoto": false,
     "battery_mah": 500,
+    "os": "Android 2.3",
     "five_g": false,
     "nfc": false,
     "weight_g": 110,
@@ -77,8 +78,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "LG Optimus L3",
-    "revid": 1382040836
+    "revid": 1390693702
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

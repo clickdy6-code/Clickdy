@@ -28,7 +28,8 @@
       "CPU": "Texas Instruments MAD2WD1 (based on ARM7TDMI)"
     },
     "Memory": {
-      "RAM": "Built-in 1.5 KB"
+      "RAM": "128 KB SRAM",
+      "Storage": "2 MB NOR Flash memory"
     },
     "Display": {
       "Display": "1.5-inch backlit monochrome graphic LCD, 84x48 px, 64 ppi, 5 lines"
@@ -57,8 +58,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Nokia 3310",
-    "revid": 1382443548
+    "revid": 1389603871
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

@@ -40,18 +40,18 @@
     "i": "",
     "y": 2026,
     "d": "2026-10-23",
-    "sc": 81,
+    "sc": 88,
     "sub": [
       96,
       82,
-      62,
+      100,
       72,
-      86
+      92
     ],
     "p": null,
     "pk": null,
     "k": {
-      "display_type": "Super Retina XDR",
+      "display_type": "Super Retina XDR OLED",
       "chipset": "Apple A20 Pro",
       "ram": 12,
       "sto": 2048,
@@ -1397,7 +1397,7 @@
     "b": "Motorola",
     "bs": "motorola",
     "n": "Moto G06",
-    "i": "",
+    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Moto_G06.jpg/250px-Moto_G06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2025,
     "d": "2025-09-23",
     "sc": 69,
@@ -19532,6 +19532,40 @@
     }
   },
   {
+    "s": "asus-zenfone-5",
+    "b": "Asus",
+    "bs": "asus",
+    "n": "ZenFone 5",
+    "i": "",
+    "y": 2018,
+    "d": "2018-08-06",
+    "sc": 42,
+    "sub": [
+      55,
+      42,
+      61,
+      26,
+      8
+    ],
+    "p": null,
+    "pk": null,
+    "k": {
+      "display_in": 6.2,
+      "display_type": "IPS",
+      "chipset": "Snapdragon 636",
+      "ram": 8,
+      "sto": 256,
+      "main_mp": 12,
+      "battery_mah": 3300,
+      "wired_w": 18,
+      "weight_g": 165,
+      "thickness_mm": 7.7,
+      "five_g": false,
+      "nfc": false,
+      "os": "Android 8.1"
+    }
+  },
+  {
     "s": "samsung-galaxy-tab-s4",
     "b": "Samsung",
     "bs": "samsung",
@@ -23754,7 +23788,7 @@
       20,
       null,
       78,
-      27,
+      28,
       null
     ],
     "p": null,
@@ -23766,6 +23800,7 @@
       "ram": 3,
       "sto": 32,
       "battery_mah": 3410,
+      "wired_w": 18,
       "weight_g": 192,
       "thickness_mm": 77.2,
       "os": "Android 5.1"
@@ -25873,19 +25908,21 @@
     "i": "",
     "y": 2014,
     "d": "2014-08-23",
-    "sc": null,
+    "sc": 29,
     "sub": [
-      null,
+      20,
       30,
       55,
-      null,
+      15,
       null
     ],
     "p": null,
     "pk": null,
     "k": {
       "display_type": "LCD",
+      "sto": 4,
       "main_mp": 2,
+      "battery_mah": 1250,
       "weight_g": 104,
       "thickness_mm": 11.8
     }
@@ -29152,36 +29189,6 @@
       "five_g": false,
       "nfc": true,
       "os": "Android 4.2"
-    }
-  },
-  {
-    "s": "htc-one-x",
-    "b": "HTC",
-    "bs": "htc",
-    "n": "One X+",
-    "i": "",
-    "y": 2012,
-    "d": "2012-11-13",
-    "sc": 21,
-    "sub": [
-      24,
-      30,
-      null,
-      15,
-      0
-    ],
-    "p": null,
-    "pk": null,
-    "k": {
-      "chipset": "NVIDIA Tegra 3 AP37",
-      "ram": 1,
-      "sto": 64,
-      "main_mp": 8,
-      "battery_mah": 2100,
-      "weight_g": 135,
-      "thickness_mm": 8.9,
-      "five_g": false,
-      "os": "Android 4.1"
     }
   },
   {
@@ -55433,7 +55440,7 @@
     "b": "Motorola",
     "bs": "motorola",
     "n": "i58sr",
-    "i": "",
+    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Motorola_i58sr.jpg/250px-Motorola_i58sr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2002,
     "d": "",
     "sc": null,
@@ -59195,7 +59202,8 @@
       "weight_g": 110,
       "thickness_mm": 11.9,
       "five_g": false,
-      "nfc": false
+      "nfc": false,
+      "os": "Android 2.3"
     }
   },
   {
@@ -60825,6 +60833,32 @@
     }
   },
   {
+    "s": "inq-chat-3g",
+    "b": "Inq",
+    "bs": "inq",
+    "n": "Chat 3G",
+    "i": "",
+    "y": null,
+    "d": "",
+    "sc": 25,
+    "sub": [
+      null,
+      null,
+      49,
+      15,
+      0
+    ],
+    "p": null,
+    "pk": null,
+    "k": {
+      "display_in": 2.4,
+      "display_type": "TFT",
+      "battery_mah": 1500,
+      "weight_g": 122,
+      "nfc": false
+    }
+  },
+  {
     "s": "infinix-note-60",
     "b": "Infinix",
     "bs": "infinix",
@@ -60977,32 +61011,6 @@
       "five_g": false,
       "nfc": false,
       "os": "Android 2.2"
-    }
-  },
-  {
-    "s": "inq-chat-3g",
-    "b": "INQ",
-    "bs": "inq",
-    "n": "Chat 3G",
-    "i": "",
-    "y": null,
-    "d": "",
-    "sc": 25,
-    "sub": [
-      null,
-      null,
-      49,
-      15,
-      0
-    ],
-    "p": null,
-    "pk": null,
-    "k": {
-      "display_in": 2.4,
-      "display_type": "TFT",
-      "battery_mah": 1500,
-      "weight_g": 122,
-      "nfc": false
     }
   },
   {
@@ -63732,6 +63740,37 @@
     }
   },
   {
+    "s": "htc-one-x",
+    "b": "HTC",
+    "bs": "htc",
+    "n": "One X",
+    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/HTC_One_X.png/250px-HTC_One_X.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "y": null,
+    "d": "",
+    "sc": 25,
+    "sub": [
+      20,
+      null,
+      49,
+      15,
+      12
+    ],
+    "p": null,
+    "pk": null,
+    "k": {
+      "display_in": 4.7,
+      "display_type": "LCD",
+      "chipset": "Nvidia Tegra 3 T30",
+      "ram": 1,
+      "battery_mah": 1800,
+      "weight_g": 130,
+      "thickness_mm": 8.9,
+      "five_g": false,
+      "nfc": true,
+      "os": "Android 4.0"
+    }
+  },
+  {
     "s": "htc-one-vx",
     "b": "HTC",
     "bs": "htc",
@@ -64258,22 +64297,25 @@
     "bs": "htc",
     "n": "Exodus",
     "i": "",
-    "y": null,
+    "y": 2018,
     "d": "",
-    "sc": null,
+    "sc": 42,
     "sub": [
       51,
       null,
-      null,
-      null,
+      63,
+      30,
       0
     ],
     "p": null,
     "pk": null,
     "k": {
+      "display_in": 6,
       "ram": 6,
       "sto": 128,
-      "five_g": false
+      "battery_mah": 3500,
+      "five_g": false,
+      "os": "Android 8"
     }
   },
   {
@@ -66650,7 +66692,7 @@
     "bs": "clicks",
     "n": "Communicator",
     "i": "",
-    "y": 2026,
+    "y": 2027,
     "d": "",
     "sc": 70,
     "sub": [
@@ -67067,7 +67109,7 @@
     "b": "BlackBerry",
     "bs": "blackberry",
     "n": "Porsche Design P'9983",
-    "i": "",
+    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/BlackBerry_Porsche_Design_P%279983%2C_front.jpg/250px-BlackBerry_Porsche_Design_P%279983%2C_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": null,
     "d": "",
     "sc": 19,
@@ -67545,37 +67587,6 @@
       "five_g": false,
       "nfc": false,
       "os": "Android 6.0"
-    }
-  },
-  {
-    "s": "asus-zenfone-5",
-    "b": "Asus",
-    "bs": "asus",
-    "n": "ZenFone 5",
-    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Asus_zenfone_5_Front.JPG/250px-Asus_zenfone_5_Front.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "y": 2014,
-    "d": "",
-    "sc": 26,
-    "sub": [
-      20,
-      34,
-      49,
-      15,
-      4
-    ],
-    "p": null,
-    "pk": null,
-    "k": {
-      "display_in": 5,
-      "display_type": "IPS LCD",
-      "chipset": "A500CG: Intel Atom Z2580",
-      "ram": 2,
-      "sto": 32,
-      "main_mp": 8,
-      "battery_mah": 2110,
-      "weight_g": 145,
-      "five_g": false,
-      "os": "Android 4.3"
     }
   },
   {
