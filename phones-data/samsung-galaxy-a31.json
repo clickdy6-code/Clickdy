@@ -35,7 +35,7 @@
       "GPU": "Mali-G52 MC2"
     },
     "Memory": {
-      "RAM": "4, 6, 8, 12 GB RAM",
+      "RAM": "4 or 6 GB RAM",
       "Storage": "64 and 128 GB",
       "Card slot": "microSDXC, expandable up to 512 GB"
     },
@@ -48,7 +48,7 @@
     },
     "Battery": {
       "Battery": "5000 mAh",
-      "Charging": "Fast charging at 15 W"
+      "Charging": "Fast charging at 15W"
     }
   },
   "key": {
@@ -56,7 +56,7 @@
     "display_type": "Super AMOLED",
     "chipset": "MediaTek Helio P65",
     "ram_gb": [
-      12
+      6
     ],
     "storage_gb": [
       128
@@ -82,8 +82,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy A31",
-    "revid": 1383538035
+    "revid": 1390542035
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

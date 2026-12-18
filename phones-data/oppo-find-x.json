@@ -10,17 +10,20 @@
   "specs": {
     "Launch": {
       "Announced / released": "18 July 2018",
-      "Series": "Oppo Find",
+      "Series": "Find X",
       "Predecessor": "Oppo Find 7",
       "Successor": "Oppo Find X2"
     },
+    "Network": {
+      "Technology": "2G, 3G, LTE, LTE-A"
+    },
     "Body": {
+      "Form factor": "Slate",
       "Dimensions": "156.7 x 74.2 x 9.6 mm",
-      "Weight": "186 g",
-      "Other": "2G, 3G, LTE, LTE-A"
+      "Weight": "186 g"
     },
     "Platform": {
-      "Operating system": "Android 8.1 \"Oreo\" with ColorOS 5.0",
+      "Operating system": "Original: Android 8.1 \"Oreo\" with ColorOS 5.0 , Current: Android 10 with ColorOS 7.0",
       "Chipset": "Qualcomm Snapdragon 845",
       "CPU": "Snapdragon: Octa-core (4x2.8 GHz Kryo 385 Gold & 4x1.7 GHz Kryo 385 Silver)",
       "GPU": "Adreno 630"
@@ -64,6 +67,7 @@
     "video": "4K@60fps",
     "battery_mah": 3730,
     "os": "Android 8.1",
+    "five_g": false,
     "nfc": true,
     "usb": "USB-C",
     "weight_g": 186,
@@ -79,8 +83,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Oppo Find X",
-    "revid": 1378527385
+    "revid": 1389247659
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

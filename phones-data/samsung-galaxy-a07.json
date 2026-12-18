@@ -32,7 +32,7 @@
       "Weight": "LTE models: 184 g, 5G models: 199 g"
     },
     "Platform": {
-      "Operating system": "Original:, LTE versions (except A07s): Android 15 with One UI 7.0, A07s: Android 16 with One UI 8.5, 5G versions: Android 16 with One UI 8.0, Current:, All (except A07 LTE/A07s/M07/F07): Android 16 with One UI 8.5, (A07 LTE/A07s/M07/F07): Android 17 with One UI 9.0",
+      "Operating system": "Original:, LTE versions (except A07s): Android 15 with One UI 7.0, A07s: Android 16 with One UI 8.5, 5G versions: Android 16 with One UI 8.0, Current:, F70e 5G and M17e 5G only: Android 16 with One UI 8.5, All (except F70e 5G and M17e 5G): Android 17 with One UI 9.0",
       "Chipset": "LTE models: MediaTek Helio G99 (6 nm), 5G models: MediaTek Dimensity 6300 (6nm)",
       "CPU": "LTE models: Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55), 5G models: Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
       "GPU": "LTE models: Mali-G57 MC2, 5G models: Mali-G57 MP2"
@@ -95,8 +95,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy A07",
-    "revid": 1383575006
+    "revid": 1388263094
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

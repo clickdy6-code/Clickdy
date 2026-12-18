@@ -24,7 +24,8 @@
       "Successor": "Samsung Galaxy S4"
     },
     "Network": {
-      "Technology": "2G GSM/GPRS/EDGE: 850, 900, 1800, 1900 MHz, 3G UMTS/CDMA2000/HSPA+: 850, 900, 1700, 1800 (Korean Pcs LG U+), 1900, 2100 MHz, 4G LTE: 700, 800, 850, 1700, 1800, 1900, 2500, 2600 MHz, TD-SCDMA (China Mobile Variant) and GT-i9305"
+      "Technology": "2G GSM/GPRS/EDGE: 850, 900, 1800, 1900 MHz, 3G UMTS/CDMA2000/HSPA+: 850, 900, 1700, 1800 (Korean Pcs LG U+), 1900, 2100 MHz, 4G LTE: 700, 800, 850, 1700, 1800, 1900, 2500, 2600 MHz, TD-SCDMA (China Mobile Variant) and GT-i9305",
+      "SIM": "microSIM"
     },
     "Body": {
       "Form factor": "Slate",
@@ -49,8 +50,12 @@
       "Rear camera": "8 megapixels",
       "Front camera": "1.9 megapixels, Zero shutter lag, HD video (720p) at 30 frames/s"
     },
+    "Sound": {
+      "Sound": "Mono speaker, earpiece, 3.5mm 3.5mm headphone jack"
+    },
     "Battery": {
-      "Battery": "2,100 mAh, 7.98 Wh, 3.8 V Li-ion, User replaceable"
+      "Battery": "2,100 mAh, 7.98 Wh, 3.8 V Li-ion, User replaceable",
+      "Charging": "5W charging, Qi wireless charging accessory"
     }
   },
   "key": {
@@ -66,6 +71,7 @@
       64
     ],
     "battery_mah": 2100,
+    "wired_w": 5,
     "os": "Android 4.0",
     "five_g": false,
     "weight_g": 133,
@@ -82,8 +88,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy S III",
-    "revid": 1383613310
+    "revid": 1391107720
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

@@ -22,11 +22,11 @@
     },
     "Body": {
       "Form factor": "Slider",
-      "Dimensions": "144 x 58 x 15mm",
+      "Dimensions": "114 x 58 x 15mm",
       "Weight": "150g"
     },
     "Platform": {
-      "CPU": "ARM9 115 MHz"
+      "CPU": "ARM926EJ-S 297 MHz"
     },
     "Memory": {
       "RAM": "190 MB Internal, microSD (TransFlash) external memory card slot"
@@ -62,8 +62,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung SGH-A877",
-    "revid": 1361483440
+    "revid": 1385664857
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

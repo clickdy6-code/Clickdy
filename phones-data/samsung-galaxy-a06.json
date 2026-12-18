@@ -33,7 +33,7 @@
       "Weight": "A06: 189 g, A06 5G, M06 5G and F06 5G: 191 g"
     },
     "Platform": {
-      "Operating system": "Original:, A06: Android 14 with One UI 6.1, A06 5G, M06 5G and F06 5G: Android 15 with One UI 7.0, Current:, A06: Android 16 with One UI 8.0, A06 5G, M06 5G and F06 5G: Android 16 with One UI 8.5",
+      "Operating system": "Original:, LTE variant: Android 14 with One UI 6.1, 5G variants: Android 15 with One UI 7.0, Current:, LTE variant: Android 16 with One UI 8.0, 5G variants: Android 17 with One UI 9.0",
       "Chipset": "A06: MediaTek Helio G85 (12 nm), A06 5G, M06 5G and F06 5G: MediaTek Dimensity 6300 (6 nm)",
       "CPU": "A06: Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55), A06 5G: Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
       "GPU": "A06: Mali-G52 MC2, A06 5G, M06 5G and F06 5G: Mali-G57 MC2"
@@ -96,8 +96,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy A06",
-    "revid": 1381417137
+    "revid": 1385767957
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

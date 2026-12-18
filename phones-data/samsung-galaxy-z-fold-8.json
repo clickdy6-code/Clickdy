@@ -19,8 +19,8 @@
   "specs": {
     "Launch": {
       "Announced / released": "Z Fold 8 and Z Fold 8 Ultra: 2026-08-07",
-      "Discontinued": "predecessor = Samsung Galaxy Z Fold 7",
-      "Series": "Galaxy Z"
+      "Series": "Galaxy Z",
+      "Predecessor": "Samsung Galaxy Z Fold 7"
     },
     "Network": {
       "Technology": "2G / 3G / 4G / 5G",
@@ -28,7 +28,7 @@
     },
     "Body": {
       "Form factor": "Foldable (book-style)",
-      "Dimensions": "Z Fold 8: , Folded: 123.9 mm H, W, D, Unfolded: 123.9 mm H, 161.4 mm W, D, Z Fold 8 Ultra:, Folded: 158.4 mm H, 72.8 mm W, 8.9 mm D, Unfolded: 158.4 mm H, 143.2 mm W, D",
+      "Dimensions": "Z Fold 8: , Folded: 123.9 mm H, 81.9 mm W, 9.7 mm D, Unfolded: 123.9 mm H, 161.4 mm W, 4.5 mm D, Z Fold 8 Ultra:, Folded: 158.4 mm H, 72.8 mm W, 8.9 mm D, Unfolded: 158.4 mm H, 143.2 mm W, 4.1 mm D",
       "Weight": "Z Fold 8: 201 g, Z Fold 8 Ultra: 215 g"
     },
     "Platform": {
@@ -41,22 +41,24 @@
       "Storage": "256GB, 512GB, 1TB"
     },
     "Display": {
-      "Display": "Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, nits (peak), 8 .0 inches, 204.cm2 (~90.% screen-to-body ratio), x pixels, ~ppi"
+      "Display": "Z Fold 8: Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 3,000 nits (peak), 7.6 inches, 2448 x 1848 pixels, 4:3 aspect ratio, ~403 ppi, Z Fold 8 Ultra: Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 3,000 nits (peak), 8.0 inches, 204.4 cm2 (~90.1% screen-to-body ratio), 2504 x 2256 pixels, ~422 ppi"
     },
     "Sound": {
       "Sound": "Stereo speakers"
     },
     "Battery": {
       "Battery": "Z Fold 8: 4,800 mAh dual battery, Z Fold 8 Ultra: 5,000 mAh dual battery",
-      "Charging": "wired (% in 30 min), 20W wireless, 4.5W reverse wireless"
+      "Charging": "45W wired, 20W wireless, 4.5W reverse wireless"
     },
     "Connectivity": {
-      "Connectivity": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct, Bluetooth ., A2DP, LE, aptX HD, GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 3.2 , OTG"
+      "Connectivity": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct, Bluetooth 6.0, A2DP, LE, aptX HD, GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 3.2 Gen 1, OTG"
     }
   },
   "key": {
+    "display_in": 7.6,
     "display_type": "LTPO AMOLED",
     "refresh_hz": 120,
+    "peak_nits": 3000,
     "chipset": "Qualcomm Snapdragon 8 Elite Gen 5",
     "ram_gb": [
       12,
@@ -69,14 +71,14 @@
     ],
     "battery_mah": 4800,
     "wireless_w": 20,
-    "wired_w": 20,
+    "wired_w": 45,
     "os": "Android 17",
     "five_g": true,
     "nfc": false,
     "usb": "USB-C",
     "esim": true,
     "weight_g": 201,
-    "thickness_mm": 161.4,
+    "thickness_mm": 9.7,
     "year": 2026
   },
   "sources": [
@@ -86,11 +88,11 @@
     }
   ],
   "attribution": "Specification data adapted from the Wikipedia article \"Samsung Galaxy Z Fold 8\" (CC BY-SA 4.0), with changes: formatting cleaned and summarised.",
-  "variants_note": false,
+  "variants_note": true,
   "wikipedia": {
     "title": "Samsung Galaxy Z Fold 8",
-    "revid": 1383620997
+    "revid": 1392226151
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

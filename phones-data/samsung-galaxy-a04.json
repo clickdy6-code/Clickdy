@@ -39,7 +39,7 @@
       "GPU": "A04: PowerVR GE8320, A04s: Mali-G52"
     },
     "Memory": {
-      "RAM": "A04/A04e: 3 or 4 GB, A04s: 4, 6 or 8 GB RAM",
+      "RAM": "3 or 4 GB RAM",
       "Storage": "32, 64, 128 GB eMMC 5.1",
       "Card slot": "microSDXC"
     },
@@ -62,8 +62,7 @@
     "display_type": "LCD",
     "chipset": "A04/A04e: MediaTek Helio P35",
     "ram_gb": [
-      4,
-      8
+      4
     ],
     "storage_gb": [
       128
@@ -93,8 +92,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy A04",
-    "revid": 1380481440
+    "revid": 1389347736
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

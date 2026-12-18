@@ -19,15 +19,15 @@
     },
     "Body": {
       "Form factor": "Bar",
-      "Dimensions": "Tab S12: 165.3 × 253.8 × 5.5 mm, Tab S12 Ultra: 208.5 × 326.3 × 5.1 mm"
+      "Dimensions": "Tab S12+: 187.8 × 289.5 × 5.3 mm, Tab S12 Ultra: 208.5 × 326.3 × 5.1 mm"
     },
     "Platform": {
       "Operating system": "Android 17 with One UI 9",
       "Chipset": "MediaTek Dimensity 9500+"
     },
     "Memory": {
-      "RAM": "Tab S12: 12 GB RAM, Tab S12 Ultra: 12 GB, 16 GB RAM",
-      "Storage": "Tab S12: 128 GB, 256 GB, 512 GB, Tab S12 Ultra: 256 GB, 512 GB, 1 TB",
+      "RAM": "Tab S12+: 12 GB RAM, Tab S12 Ultra: 12 GB, 16 GB RAM",
+      "Storage": "Tab S12+: 256 GB, 512 GB, Tab S12 Ultra: 256 GB, 512 GB, 1 TB",
       "Card slot": "Dedicated microSDXC slot"
     },
     "Battery": {
@@ -42,7 +42,6 @@
       16
     ],
     "storage_gb": [
-      128,
       256,
       512,
       1024
@@ -64,8 +63,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy Tab S12",
-    "revid": 1379254923
+    "revid": 1388085692
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

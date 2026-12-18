@@ -18,7 +18,9 @@
   ],
   "specs": {
     "Launch": {
-      "Series": "Samsung ATIV"
+      "Series": "Samsung ATIV",
+      "Predecessor": "Samsung Focus S",
+      "Successor": "Samsung ATIV SE"
     },
     "Network": {
       "Technology": "1700 MHz LTE (SGH-T899M); 2G GSM/GPRS/EDGE – 850, 900, 1,800, 1,900 MHz; HSPA – 700, 800, 1,700, 1,900, 2,100 MHz"
@@ -68,8 +70,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Ativ S",
-    "revid": 1383613263
+    "revid": 1387077661
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

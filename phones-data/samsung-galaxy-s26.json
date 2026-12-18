@@ -23,7 +23,8 @@
       "Predecessor": "Samsung Galaxy S25"
     },
     "Network": {
-      "Technology": "GSM CDMA 2G, HSDPA CDMA2000 3G, 4G LTE, 5G"
+      "Technology": "GSM CDMA 2G, HSDPA CDMA2000 3G, 4G LTE, 5G",
+      "SIM": "2x nanoSIM + 1x eSIM, 1x nanoSIM + 2x eSIM, Maximum of two active SIMs at once"
     },
     "Body": {
       "Form factor": "Slate",
@@ -33,9 +34,11 @@
     "Platform": {
       "Operating system": "Original:, All except S26 FE: Android 16 with One UI 8.5, S26 FE: Android 17 with One UI 9.0, Current: , All: Android 17 with One UI 9.0",
       "Chipset": "S26 & S26+ (US, China) & S26 Ultra: Qualcomm Snapdragon 8 Elite Gen 5 (3 nm), S26 & S26+ (worldwide): Samsung Exynos 2600 (2 nm), S26 FE: Samsung Exynos 2500",
+      "CPU": "S26 & S26+ (US, China) & S26 Ultra (worldwide): 2x 4.74 GHz Prime cores + 6x 3.6 GHz Performance cores, S26 & S26+ (worldwide):: 1x 3.8 GHz C1‑Ultra + 3.25 GHz C1-Pro + 6x 2.75 GHz C1-Pro, S26 FE: 1x 3.3 GHz Cortex-X925 + 2x 2.74 GHz Cortex-A725 + 5x 2.36 GHz Cortex-A725 + 2x 1.8 GHz Cortex-A520",
       "GPU": "S26 & S26+ (US, China) & S26 Ultra (worldwide): Adreno 840, S26 & S26+ (worldwide): Xclipse 960, S26 FE: Adreno 840"
     },
     "Memory": {
+      "RAM": "S26 & S26+: 12 GB, S26 Ultra: 12 GB, 16 GB, S26 FE: 8 GB, LPDDR5X",
       "Storage": "S26 & S26+: 256, 512 GB, S26 Ultra: 256, 512 GB, 1 TB, S26 FE: 128, 256, 512 GB, UFS 4.0"
     },
     "Battery": {
@@ -43,11 +46,16 @@
       "Charging": "S26:, 25W Super Fast Charging, 15W Fast Wireless Charging, S26+:, 45W Super Fast Charging, 20W Fast Wireless Charging, S26 Ultra:, 60W Super Fast Charging, 25W Fast Wireless Charging, S26 FE: Super fast charging 2.0 at 45W, All:, Qi2 wireless charging at up to 15W, Reverse charging at 4.5W (wired and wireless), All: 4.5W Reverse Wireless Charging"
     },
     "Connectivity": {
-      "Connectivity": "Wi-Fi 7, NFC"
+      "Connectivity": "Wi-Fi 6E (S26 FE) or Wi-Fi 7 (S26, S26+, S26 Ultra), Near field communication, NFC (all models), Bluetooth 5.4 (S26 FE, S26, S26+) or Bluetooth 6.0 (S26+ and S26 Ultra), Ultra wide-band, UWB (S26+ and S26 Ultra)"
     }
   },
   "key": {
     "chipset": "S26 & S26+",
+    "ram_gb": [
+      8,
+      12,
+      16
+    ],
     "storage_gb": [
       512,
       1024
@@ -58,7 +66,8 @@
     "os": "Android 16",
     "five_g": true,
     "nfc": true,
-    "wifi": "Wi-Fi 7",
+    "wifi": "Wi-Fi 6E",
+    "esim": true,
     "weight_g": 167,
     "thickness_mm": 7.2,
     "year": 2026
@@ -73,8 +82,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy S26",
-    "revid": 1383386844
+    "revid": 1392062915
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

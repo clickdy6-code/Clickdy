@@ -1,6 +1,6 @@
 {
   "slug": "oppo-reno14",
-  "brand": "Oppo",
+  "brand": "OPPO",
   "name": "Reno14",
   "status": "published",
   "announced": "2025-05-15",
@@ -9,63 +9,69 @@
   "images": [],
   "specs": {
     "Launch": {
-      "Announced / released": "2025-05-15 (China), 2025-07-01 (International)",
+      "Announced / released": "Reno14 / Reno14 Pro: 2025-05-15, Reno14 F: 2025-06-25, Reno14 FS: 2025-09-04",
       "Series": "OPPO Reno series",
-      "Predecessor": "Oppo Reno13"
+      "Predecessor": "Oppo Reno13",
+      "Successor": "Oppo Reno15"
     },
     "Network": {
-      "Technology": "GSM, HSPA, LTE, 5G"
+      "SIM": "Reno14 / Reno14 Pro:, nano-SIM + nano-SIM + eSIM (max 2 at a time), nano-SIM + nano-SIM, Reno14 F / Reno14 FS:, nano-SIM + nano-SIM, nano-SIM + eSIM"
     },
     "Body": {
       "Form factor": "Slate",
-      "Weight": "F / FS: ~180 g"
+      "Dimensions": "Reno14:, 157.90 mm H, 74.73 mm W, 7.42 mm D, Reno14 Pro:, 163.35 mm H, 76.98 mm W, 7.48 mm (Titanium Gray), 7.58 mm (Opal White) D, Reno14 F / Reno14 FS:, 158.12 mm H, 74.97 mm W, 7.74 mm (Luminous Green), 7.78 mm (Opal Blue) D",
+      "Weight": "Reno14:, 187 g, Reno14 Pro:, 201 g, Reno14 F / Reno14 FS:, 180 g"
     },
     "Platform": {
-      "Operating system": "ColorOS 15.0 (based on Android)",
-      "Chipset": "Reno14 Pro 5G: MediaTek Dimensity 8450, Reno14 5G: MediaTek Dimensity 8350, Reno14 F / FS 5G: Qualcomm Snapdragon 6 Gen 1"
+      "Operating system": "Original: Android 15 with ColorOS 15.0.2, Current: Android 16 with ColorOS 16.0.5 (Reno14 F / Reno14 FS), ColorOS 16.0.10 (Reno14 / Reno14 Pro)",
+      "Chipset": "Reno14:, MediaTek Dimensity 8350 (4 nm), Reno14 Pro:, MediaTek Dimensity 8450 (4 nm), Reno14 F / Reno14 FS:, Qualcomm SM6450 Snapdragon 6 Gen 1 (4 nm)",
+      "CPU": "Reno14:, Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510), Reno14 Pro:, Octa-core (1x3.25 GHz Cortex-A725 & 3x3.0 GHz Cortex-A725 & 4x2.1 GHz Cortex-A725), Reno14 F / Reno14 FS:, Octa-core (4x2.2 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+      "GPU": "Reno14:, Mali-G615 MC6 (1400 MHz), Reno14 Pro:, Mali-G720 MC7 (1300 MHz), Reno14 F / Reno14 FS:, Adreno 710 (676 MHz)"
     },
     "Memory": {
-      "RAM": "8 GB, 12 GB, 16 GB",
-      "Storage": "128 GB, 256 GB, 512 GB"
+      "RAM": "Reno14:, 8 / 12 / 16 GB RAM (LPDDR5X), Reno14 Pro:, 12 / 16 GB RAM (LPDDR5X), Reno14 F / Reno14 FS:, 8 / 12 GB RAM (LPDDR4X)",
+      "Storage": "Reno14 / Reno14 Pro:, 256 / 512 GB / 1 TB (UFS 3.1), Reno14 F / Reno14 FS:, 256 / 512 GB (UFS 3.1)",
+      "Card slot": "Reno14 / Reno14 Pro:, N/A, Reno14 F / Reno14 FS:, microSDXC, expandable up to 2 TB"
     },
     "Display": {
-      "Display": "AMOLED, 120 Hz"
+      "Display": "Reno14: 6.59 in, 1256 x 2760 px resolution, (~460 ppi density), AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR10+, 600 nits (typ), 1200 nits (HBM), Corning Gorilla Glass 7i or Crystal Shield Glass, Reno14 Pro: 6.83 in, 1272 x 2800 px resolution, (~450 ppi density), AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR10+, 600 nits (typ), 1200 nits (HBM), Corning Gorilla Glass 7i or Crystal Shield Glass, Reno14 F / Reno14 FS: 6.57 in, 1080 x 2372 px resolution, (~397 ppi density), AMOLED, 1B colors, 120Hz, 600 nits (typ), 1400 nits (HBM), AGC Dragontrail DT-Star D+"
     },
     "Cameras": {
-      "Rear camera": "Reno14 Pro 5G, 50 MP (wide, OIS), 50 MP (ultrawide), 50 MP (telephoto, OIS, 3.5×), Reno14 5G, 50 MP (wide, OIS), 8 MP (ultrawide), 50 MP (telephoto, OIS, 3.5×), Reno14 F / FS 5G, 50 MP (wide, OIS), 8 MP (ultrawide), 2 MP (macro)",
-      "Front camera": "Pro / Reno14 5G: 50 MP (AF), F / FS: 32 MP (AF)"
+      "Rear camera": "Triple-Camera Setup, Reno14:, Primary: Sony IMX 882; 50 Megapixel, MP (5P lens), 26mm, FoV 79°, 1/1.95\", 0.8Micrometre, µm, 2-axis Phase detection autofocus, PDAF, Optical image stabilization, OIS, Telephoto: 50 Megapixel, MP (4P lens), 80mm, FoV 30°, 1/2.76\", 0.64Micrometre, µm, Phase detection autofocus, PDAF, 2-axis Optical image stabilization, OIS, 3.5x optical zoom, Ultrawide: 8 Megapixel, MP (5P lens), 15mm, FoV 116°, 1/4.0\", 1.12Micrometre, µm, AF, Reno14 Pro:, Primary: 50 Megapixel, MP (6P lens), 24mm, FoV 85°, 1/1.55\", 1.0Micrometre, µm, Phase detection autofocus, PDAF, 2-axis Optical image stabilization, OIS, Periscope Telephoto: 50 Megapixel, MP (4P lens), 80mm, FoV 30°, Phase det",
+      "Front camera": "Reno14 / Reno14 Pro:, 50 Megapixel, MP (5P lens), 21mm (wide), FoV 90°, AF, Reno14 F / Reno14 FS:, 32 Megapixel, MP (5P lens), 22mm (wide), FoV 90°, 1/2.74\", 0.8Micrometre, µm, FF, Camera features:, Reno14 / Reno14 Pro: Panorama, HDR, Reno14 F / Reno14 FS: Panorama, Video recording:, Reno14 / Reno14 Pro: 4K resolution, 4K@30/60Frame rate, fps, 1080p@30/60Frame rate, fps, gyro-EIS, High dynamic range, HDR, Reno14 F / Reno14 FS: 1080p@30Frame rate, fps"
     },
     "Sound": {
       "Sound": "Stereo speakers"
     },
     "Battery": {
-      "Battery": "Reno14 Pro 5G: 6200 mAh, Reno14 / F / FS 5G: 6000 mAh",
-      "Charging": "80 W SUPERVOOC (wired), 50 W AIRVOOC (Pro only)"
+      "Battery": "Reno14 / Reno14 F / Reno14 FS:, 6000 mAh, Reno14 Pro:, 6200 mAh",
+      "Charging": "Reno14:, 80W SuperVOOC (11V / 7.3A), 33W PPS (11V / 3A), 13.5W PD (9V / 1.5A), Reverse wired, Reno14 Pro:, 80W SuperVOOC (11V / 7.3A), 33W UFCS (11V / 3A), 33W PPS (11V / 3A), 13.5W PD (9V / 1.5A), Wireless:, 50W AirVOOC, Reverse wired, Reno14 F / Reno14 FS:, 45W SuperVOOC (11V / 4.1A), 45W PPS, 13.5W PD2 (9V / 1.5A), 13.5W QC2.0 (9V / 1.5A), Reverse wired"
+    },
+    "Connectivity": {
+      "Connectivity": "Reno14 / Reno14 Pro:, Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Reno14 F / Reno14 FS:, Wi-Fi 802.11 a/b/g/n/ac, dual-band"
     }
   },
   "key": {
+    "display_in": 6.59,
     "display_type": "AMOLED",
-    "refresh_hz": 120,
-    "chipset": "Reno14 Pro 5G: MediaTek Dimensity 8450",
+    "refresh_hz": 840,
+    "peak_nits": 1400,
+    "chipset": "Reno14:",
     "ram_gb": [
-      8,
       12,
       16
     ],
     "storage_gb": [
-      128,
-      256,
-      512
+      512,
+      1024
     ],
-    "main_mp": 50,
-    "cameras": 5,
-    "ois": true,
-    "telephoto": true,
-    "front_mp": 50,
-    "battery_mah": 6200,
+    "battery_mah": 6000,
     "wired_w": 80,
-    "five_g": true,
-    "weight_g": 180,
+    "os": "Android 15",
+    "nfc": false,
+    "esim": true,
+    "weight_g": 187,
+    "thickness_mm": 7.42,
     "year": 2025
   },
   "sources": [
@@ -75,11 +81,11 @@
     }
   ],
   "attribution": "Specification data adapted from the Wikipedia article \"Oppo Reno14\" (CC BY-SA 4.0), with changes: formatting cleaned and summarised.",
-  "variants_note": false,
+  "variants_note": true,
   "wikipedia": {
     "title": "Oppo Reno14",
-    "revid": 1369721245
+    "revid": 1385409823
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

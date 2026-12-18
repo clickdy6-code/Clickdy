@@ -386,27 +386,29 @@
     "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Samsung_Galaxy_Z_Fold8_and_Fold8_Ultra.jpg/250px-Samsung_Galaxy_Z_Fold8_and_Fold8_Ultra.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2026,
     "d": "2026-08-07",
-    "sc": 82,
+    "sc": 85,
     "sub": [
       99,
       null,
-      91,
-      65,
+      92,
+      74,
       52
     ],
     "p": null,
     "pk": null,
     "k": {
+      "display_in": 7.6,
       "display_type": "LTPO AMOLED",
       "refresh_hz": 120,
+      "peak_nits": 3000,
       "chipset": "Qualcomm Snapdragon 8 Elite Gen 5",
       "ram": 16,
       "sto": 1024,
       "battery_mah": 4800,
-      "wired_w": 20,
+      "wired_w": 45,
       "wireless_w": 20,
       "weight_g": 201,
-      "thickness_mm": 161.4,
+      "thickness_mm": 9.7,
       "five_g": true,
       "nfc": false,
       "os": "Android 17"
@@ -420,9 +422,9 @@
     "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Galaxy_Z_Flip8_-_4.jpg/250px-Galaxy_Z_Flip8_-_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2026,
     "d": "2026-08-07",
-    "sc": 78,
+    "sc": 80,
     "sub": [
-      88,
+      97,
       84,
       91,
       57,
@@ -435,7 +437,7 @@
       "display_type": "LTPO AMOLED",
       "refresh_hz": 120,
       "peak_nits": 2600,
-      "chipset": "Z Flip 8",
+      "chipset": "USA/Canada/China: Qualcomm Snapdragon 8 Elite Gen 5 for Gala",
       "ram": 12,
       "sto": 512,
       "main_mp": 50,
@@ -760,18 +762,19 @@
     "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg/250px-20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2026,
     "d": "2026-03-11",
-    "sc": 85,
+    "sc": 84,
     "sub": [
-      100,
+      97,
       null,
       null,
       68,
-      78
+      80
     ],
     "p": null,
     "pk": null,
     "k": {
       "chipset": "S26 & S26+",
+      "ram": 16,
       "sto": 1024,
       "battery_mah": 4300,
       "wired_w": 60,
@@ -2259,37 +2262,6 @@
     }
   },
   {
-    "s": "oppo-reno14",
-    "b": "Oppo",
-    "bs": "oppo",
-    "n": "Reno14",
-    "i": "",
-    "y": 2025,
-    "d": "2025-05-15",
-    "sc": 86,
-    "sub": [
-      84,
-      100,
-      91,
-      91,
-      38
-    ],
-    "p": null,
-    "pk": null,
-    "k": {
-      "display_type": "AMOLED",
-      "refresh_hz": 120,
-      "chipset": "Reno14 Pro 5G: MediaTek Dimensity 8450",
-      "ram": 16,
-      "sto": 512,
-      "main_mp": 50,
-      "battery_mah": 6200,
-      "wired_w": 80,
-      "weight_g": 180,
-      "five_g": true
-    }
-  },
-  {
     "s": "oppo-a5",
     "b": "Oppo",
     "bs": "oppo",
@@ -2321,6 +2293,40 @@
       "thickness_mm": 8,
       "five_g": true,
       "nfc": true,
+      "os": "Android 15"
+    }
+  },
+  {
+    "s": "oppo-reno14",
+    "b": "OPPO",
+    "bs": "oppo",
+    "n": "Reno14",
+    "i": "",
+    "y": 2025,
+    "d": "2025-05-15",
+    "sc": 80,
+    "sub": [
+      97,
+      null,
+      85,
+      90,
+      6
+    ],
+    "p": null,
+    "pk": null,
+    "k": {
+      "display_in": 6.59,
+      "display_type": "AMOLED",
+      "refresh_hz": 840,
+      "peak_nits": 1400,
+      "chipset": "Reno14:",
+      "ram": 16,
+      "sto": 1024,
+      "battery_mah": 6000,
+      "wired_w": 80,
+      "weight_g": 187,
+      "thickness_mm": 7.42,
+      "nfc": false,
       "os": "Android 15"
     }
   },
@@ -4719,7 +4725,7 @@
     "b": "Xiaomi",
     "bs": "xiaomi",
     "n": "Redmi 13C",
-    "i": "",
+    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Redmi_13C.jpg/250px-Redmi_13C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2023,
     "d": "2023-11-09",
     "sc": 61,
@@ -5167,13 +5173,13 @@
     "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg/250px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2023,
     "d": "2023-09-21",
-    "sc": 72,
+    "sc": 77,
     "sub": [
       63,
       null,
       89,
       83,
-      44
+      null
     ],
     "p": null,
     "pk": null,
@@ -5188,7 +5194,6 @@
       "wired_w": 120,
       "weight_g": 188.5,
       "thickness_mm": 8,
-      "five_g": true,
       "os": "Android 13"
     }
   },
@@ -7337,7 +7342,7 @@
     "b": "Realme",
     "bs": "realme",
     "n": "C33",
-    "i": "",
+    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Realme_C33.png/250px-Realme_C33.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2022,
     "d": "2022-09-12",
     "sc": 46,
@@ -7615,9 +7620,9 @@
     "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Samsung_Galaxy_A04e_back_side%2C_with_the_copper_color.jpg/250px-Samsung_Galaxy_A04e_back_side%2C_with_the_copper_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2022,
     "d": "2022-08-24",
-    "sc": 65,
+    "sc": 58,
     "sub": [
-      63,
+      39,
       84,
       65,
       75,
@@ -7629,7 +7634,7 @@
       "display_in": 6.5,
       "display_type": "LCD",
       "chipset": "A04/A04e: MediaTek Helio P35",
-      "ram": 8,
+      "ram": 4,
       "sto": 128,
       "main_mp": 50,
       "battery_mah": 5000,
@@ -14635,9 +14640,9 @@
     "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/GalaxyA31.png/250px-GalaxyA31.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2020,
     "d": "2020-04-27",
-    "sc": 77,
+    "sc": 69,
     "sub": [
-      77,
+      51,
       82,
       89,
       58,
@@ -14649,7 +14654,7 @@
       "display_in": 6.4,
       "display_type": "Super AMOLED",
       "chipset": "MediaTek Helio P65",
-      "ram": 12,
+      "ram": 6,
       "sto": 128,
       "main_mp": 48,
       "battery_mah": 5000,
@@ -19716,6 +19721,7 @@
       "main_mp": 16,
       "battery_mah": 3730,
       "weight_g": 186,
+      "five_g": false,
       "nfc": true,
       "os": "Android 8.1"
     }
@@ -25778,32 +25784,6 @@
     }
   },
   {
-    "s": "samsung-galaxy-tab-active",
-    "b": "Samsung",
-    "bs": "samsung",
-    "n": "Galaxy Tab Active",
-    "i": "",
-    "y": 2014,
-    "d": "2014-09-04",
-    "sc": 40,
-    "sub": [
-      36,
-      30,
-      null,
-      59,
-      38
-    ],
-    "p": null,
-    "pk": null,
-    "k": {
-      "chipset": "Qualcomm Snapdragon 400",
-      "main_mp": 3.15,
-      "battery_mah": 4450,
-      "five_g": true,
-      "os": "Android 4.4"
-    }
-  },
-  {
     "s": "huawei-ascend-g7",
     "b": "Huawei",
     "bs": "huawei",
@@ -30200,6 +30180,7 @@
       "ram": 5,
       "sto": 64,
       "battery_mah": 2100,
+      "wired_w": 5,
       "weight_g": 133,
       "thickness_mm": 8.6,
       "five_g": false,
@@ -43633,6 +43614,32 @@
       "weight_g": 123,
       "thickness_mm": 10.7,
       "nfc": false,
+      "os": "Android 4.4"
+    }
+  },
+  {
+    "s": "samsung-galaxy-tab-active",
+    "b": "Samsung",
+    "bs": "samsung",
+    "n": "Galaxy Tab Active",
+    "i": "",
+    "y": 2014,
+    "d": "",
+    "sc": 36,
+    "sub": [
+      36,
+      30,
+      null,
+      59,
+      0
+    ],
+    "p": null,
+    "pk": null,
+    "k": {
+      "chipset": "Qualcomm Snapdragon 400",
+      "main_mp": 3.15,
+      "battery_mah": 4450,
+      "five_g": false,
       "os": "Android 4.4"
     }
   },

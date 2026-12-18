@@ -24,7 +24,6 @@
       "Successor": "Redmi Note 14, POCO M7 Pro, POCO X7"
     },
     "Network": {
-      "Technology": "Redmi Note 13 / Pro / POCO M6 Pro: GSM / CDMA / HSPA / EVDO / LTE, Redmi Note 13 5G / Pro 5G / Pro+ / 13R Pro / POCO X6 / X6 Neo: GSM / CDMA / HSPA / EVDO / LTE / 5G",
       "SIM": "Redmi Note 13 / 13 5G (Global / China) / 13 Pro / 13R Pro / POCO M6 Pro / X6 / X6 Neo: Dual nano-SIM, Redmi Note 13 Pro 5G / 13 Pro+: nano-SIM + eSIM, Dual nano-SIM"
     },
     "Body": {
@@ -33,7 +32,7 @@
       "Weight": "Redmi Note 13:, 188.5 g, Redmi Note 13 5G (Global):, 174.5 g, Redmi Note 13 5G (China):, 173.5 g, Redmi Note 13 Pro:, 188 g, Redmi Note 13 Pro 5G:, 187 g, Redmi Note 13 Pro+:, 199 g, or, 204.5 g, Redmi Note 13R Pro / POCO X6 Neo:, 175 g, POCO M6 Pro:, 179 g, POCO X6:, 181 g"
     },
     "Platform": {
-      "Operating system": "Initial: Android 13 + MIUI 14 (POCO models with MIUI for POCO), Current: Android 15 + Xiaomi HyperOS 2.2",
+      "Operating system": "Initial: Android 13 + MIUI 14 (POCO models with MIUI for POCO), Current:, Redmi Note 13:, Android 15 + Xiaomi HyperOS 2.2, Redmi Note 13 5G (Global) / 13 5G (China) / 13R Pro / POCO X6 Neo:, Android 15 + Xiaomi HyperOS 3.0, Redmi Note 13 Pro / Note 13 Pro 5G / Note 13 Pro+ / POCO M6 Pro / POCO X6:, Android 16 + Xiaomi HyperOS 3.1",
       "Chipset": "Redmi Note 13: Qualcomm Snapdragon 685 (6 nm), Redmi Note 13 5G / 13R Pro / POCO X6 Neo: MediaTek Dimensity 6080 (6 nm), Redmi Note 13 Pro / POCO M6 Pro: MediaTek Helio G99 Ultra (6 nm), Redmi Note 13 Pro 5G / POCO X6: Qualcomm Snapdragon 7s Gen 2 (4 nm), Redmi Note 13 Pro+: MediaTek Dimensity 7200 Ultra (4 nm)",
       "CPU": "Redmi Note 13: Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53), Redmi Note 13 5G / 13R Pro / POCO X6 Neo: Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55), Redmi Note 13 Pro / POCO M6 Pro: Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55), Redmi Note 13 Pro 5G / POCO X6: Octa-core (4x2.40 GHz Cortex-A78 & 4x1.95 GHz Cortex-A55), Redmi Note 13 Pro+: Octa-core (2x2.8 GHz Cortex-A715 & 6x2.0 GHz Cortex-A510)",
       "GPU": "Redmi Note 13: Adreno 610, Redmi Note 13 5G / 13R Pro / 13 Pro / POCO M6 Pro / POCO X6 Neo: Mali-G57 MC2, Redmi Note 13 Pro 5G / POCO X6: Adreno 710, Redmi Note 13 Pro+: Mali-G610 MC4"
@@ -73,8 +72,6 @@
     "battery_mah": 5000,
     "wired_w": 120,
     "os": "Android 13",
-    "five_g": true,
-    "esim": true,
     "weight_g": 188.5,
     "thickness_mm": 8,
     "year": 2023
@@ -89,8 +86,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Redmi Note 13",
-    "revid": 1361327689
+    "revid": 1391712617
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

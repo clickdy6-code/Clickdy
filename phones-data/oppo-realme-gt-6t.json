@@ -10,8 +10,12 @@
   "specs": {
     "Launch": {
       "Announced / released": "2024-05-29",
-      "Series": "Realme GT",
-      "Predecessor": "Realme GT Neo5 SE"
+      "Series": "GT",
+      "Predecessor": "Realme GT Neo5 SE",
+      "Successor": "Realme GT 7T Realme Neo7 SE"
+    },
+    "Network": {
+      "Technology": "5G, 4G LTE"
     },
     "Body": {
       "Form factor": "Slate",
@@ -19,13 +23,13 @@
       "Other": "Iceberg Vapor Cooling System"
     },
     "Platform": {
-      "Operating system": "Android 14 with Realme UI 5",
+      "Operating system": "Original: Android 14 with Realme UI 5.0 , Current: Android 16 with Realme UI 7.0",
       "Chipset": "Qualcomm Snapdragon 7+ Gen 3",
       "GPU": "Adreno 732"
     },
     "Memory": {
       "RAM": "GT 6T: 8 GB / 12 GB , GT Neo6 SE: 8 GB / 12 GB / 16 GB , LPDDR5X",
-      "Storage": "GT 6T: 128 GB / 256 GB / 512 GB , GT Neo6 SE: 256 GB / 512 GB , UFS 4.0"
+      "Storage": "GT 6T: 128 GB UFS 3.1, 256 GB / 512 GB UFS 4.0, GT Neo6 SE: 256 GB / 512 GB UFS 4.0"
     },
     "Display": {
       "Display": "6.78-inch 1.5K LTPO AMOLED, 1264 x 2780 pixels, 120 Hz"
@@ -42,7 +46,7 @@
       "Charging": "SuperVOOC fast charging , GT 6T: 120W , GT Neo6 SE: 100W"
     },
     "Connectivity": {
-      "Connectivity": "5G, 4G LTE, Wi-Fi 6, Bluetooth 5.4, USB-C 2.0"
+      "Connectivity": "Wi-Fi 6, Bluetooth 5.4, USB-C 2.0"
     }
   },
   "key": {
@@ -84,8 +88,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Realme GT 6T",
-    "revid": 1361479676
+    "revid": 1391139430
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

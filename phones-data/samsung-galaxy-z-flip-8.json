@@ -23,7 +23,7 @@
       "Predecessor": "Samsung Galaxy Z Flip 7"
     },
     "Network": {
-      "Technology": "2G / 3G / 4G / 5G",
+      "Technology": "GSM CDMA 2G, HSDPA CDMA2000 3G, 4G LTE, 5G NR",
       "SIM": "Nano-SIM + eSIM + eSIM (max 2 at a time)"
     },
     "Body": {
@@ -33,12 +33,13 @@
     },
     "Platform": {
       "Operating system": "Android 17, up to 7 major Android upgrades, One UI 9",
-      "Chipset": "Z Flip 8 (USA/China): Qualcomm Snapdragon 8 Elite Gen 5 (3 nm), Z Flip 8 (Worldwide): Samsung Exynos 2600 (2 nm)",
-      "GPU": "Z Flip 8 (USA/China): Adreno 840, Z Flip 8 (Worldwide): Xclipse 960"
+      "Chipset": "USA/Canada/China: Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy (3 nm), Worldwide: Samsung Exynos 2600 (2 nm)",
+      "CPU": "USA/Canada/China: 2x 4.74 GHz Prime cores + 6x 3.6 GHz Performance cores, Worldwide: 1× 3.8 GHz C1‑Ultra + 3.25 GHz C1-Pro + 6x 2.75 GHz C1-Pro",
+      "GPU": "USA/Canada/China: Adreno 840, Worldwide: Xclipse 960"
     },
     "Memory": {
-      "RAM": "12GB",
-      "Storage": "256GB, 512GB"
+      "RAM": "12 GB LPDDR5X",
+      "Storage": "256 GB, 512 GB UFS 4.0"
     },
     "Display": {
       "Display": "Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak), 6.9 inches, 111.2 cm2 (~88.7% screen-to-body ratio), 1080 x 2520 pixels, 21:9 ratio (~397 ppi density)"
@@ -52,7 +53,7 @@
     },
     "Battery": {
       "Battery": "4300 mAh silicon-carbon",
-      "Charging": "25W wired (50% in 30 min), QC2.0, 15W wireless, 4.5W reverse wireless"
+      "Charging": "25 W wired (50% in 30 min) supporting USB Power Delivery 3.0 and Qualcomm Quick Charge 2.0, 15 W Qi2 wirelesss charging, 4.5 W reverse wireless"
     },
     "Connectivity": {
       "Connectivity": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct, Bluetooth 5.4, A2DP, LE, GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 3.2 Gen 1, OTG"
@@ -63,7 +64,7 @@
     "display_type": "LTPO AMOLED",
     "refresh_hz": 120,
     "peak_nits": 2600,
-    "chipset": "Z Flip 8",
+    "chipset": "USA/Canada/China: Qualcomm Snapdragon 8 Elite Gen 5 for Gala",
     "ram_gb": [
       12
     ],
@@ -98,8 +99,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy Z Flip 8",
-    "revid": 1383375775
+    "revid": 1391868359
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

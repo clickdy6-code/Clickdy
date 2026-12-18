@@ -41,7 +41,7 @@
     },
     "Memory": {
       "RAM": "LPDDR4X-4266 RAM, S10 and S10 5G: 8 GB, S10e: 6 or 8 GB, S10+: 8 or 12 GB, S10 Lite: 6 or 8 GB",
-      "Storage": "S10: UFS 128, 256, 512 or 1024 GB, S10e: UFS 128 or 256 GB, S10+: UFS 128, 256, 512 or 1024 GB, S10 5G: UFS 256, 512 or 1024 GB, S10 Lite: UFS 128 or 512 GB",
+      "Storage": "S10: UFS 128, 256, 512 or 1024 GB, S10e: UFS 128 or 256 GB, S10+: UFS 128, 256, 512 or 1TB, S10 5G: UFS 256, 512 or 1TB, S10 Lite: UFS 128 or 512 GB",
       "Card slot": "S10e, S10, S10+ and S10 Lite: microSD, up to 1 TB, S10 5G: none"
     },
     "Display": {
@@ -101,8 +101,8 @@
   "variants_note": true,
   "wikipedia": {
     "title": "Samsung Galaxy S10",
-    "revid": 1383373767
+    "revid": 1386918284
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

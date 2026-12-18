@@ -32,7 +32,7 @@
       "Card slot": "microSDXC"
     },
     "Cameras": {
-      "Rear camera": "Triple-Camera Setup, Primary: 50 MP, f/1.8, 27mm, FoV 78.4°, 1/2.76\", 0.64 μm, PDAF, OIS, Ultrawide: 8 MP, f/2.2, 16mm, FoV 108.7°, 1/4.0\", 1.12 μm, Macro: 2 MP, f/2.4, 1/5.0\", 1.75 μm, Camera features: LED flash, panorama, HDR, Video recording: 4K@30fps, 1080p@30fps, 720p@480fps, gyro-EIS",
+      "Rear camera": "Triple-Camera Setup, Primary: 50 MP, f/1.8, 27mm, FoV 78.4°, 1/2.76\", 0.64 μm, PDAF, OIS, Ultrawide: 8 MP, f/2.2, 16mm, FoV 108.7°, 1/4.0\", 1.12 μm, Macro: 2 MP, f/2.4, 1/5.0\", 1.75 μm, Camera features: LED flash, panorama, HDR, Video recording: 4K@30fps, 1080p@60fps 1080p@30fps, 720p@480fps, gyro-EIS",
       "Front camera": "12 MP, f/2.2, 25mm (wide), FoV 80.6°, 1/3.06\", 1.12 μm, Video recording: 1080p@30fps"
     },
     "Battery": {
@@ -77,8 +77,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy A27 5G",
-    "revid": 1382372544
+    "revid": 1389727945
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

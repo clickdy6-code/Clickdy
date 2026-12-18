@@ -6,7 +6,16 @@
   "announced": "2023-11-09",
   "released": "2023-11-09",
   "price": {},
-  "images": [],
+  "images": [
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Redmi_13C.jpg/500px-Redmi_13C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Redmi_13C.jpg/250px-Redmi_13C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Xiaomi Redmi 13C",
+      "credit": "Jau12234, Public domain via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Redmi_13C.jpg",
+      "license": "Public domain"
+    }
+  ],
   "specs": {
     "Launch": {
       "Announced / released": "13C: 2023-11-09, 13C 5G: 2023-12-06",
@@ -21,7 +30,8 @@
     "Body": {
       "Form factor": "Slate",
       "Dimensions": "H: 168 mm, W: 78 mm, D: 8.09 mm",
-      "Weight": "6.77 oz"
+      "Weight": "6.77 oz",
+      "Other": "Virtual proximity sensor"
     },
     "Platform": {
       "Operating system": "Initial: Android 13 with MIUI 14, Current: Android 15 with Xiaomi HyperOS 3",
@@ -89,8 +99,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Redmi 13C",
-    "revid": 1374696065
+    "revid": 1389779717
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

@@ -3,18 +3,18 @@
   "brand": "Samsung",
   "name": "Galaxy Tab Active",
   "status": "published",
-  "announced": "2014-09-04",
-  "released": "2014-09-04",
+  "announced": "",
+  "released": "",
   "price": {},
   "images": [],
   "specs": {
     "Launch": {
-      "Announced / released": "2014-09-04",
+      "Announced / released": "2014-11",
       "Series": "Galaxy Tab Active",
-      "Successor": "Samsung Galaxy Tab Active 5 Pro"
+      "Successor": "Samsung Galaxy Tab Active 2"
     },
     "Network": {
-      "Technology": "WiFi/5G Only"
+      "Technology": "2G / 3G / 4G (LTE only)"
     },
     "Body": {
       "Form factor": "Bar",
@@ -43,7 +43,7 @@
     "front_mp": 1.2,
     "battery_mah": 4450,
     "os": "Android 4.4",
-    "five_g": true,
+    "five_g": false,
     "year": 2014
   },
   "sources": [
@@ -56,8 +56,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Samsung Galaxy Tab Active",
-    "revid": 1381058499
+    "revid": 1390670163
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }

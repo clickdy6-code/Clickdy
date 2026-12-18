@@ -6,7 +6,16 @@
   "announced": "2022-09-12",
   "released": "2022-09-12",
   "price": {},
-  "images": [],
+  "images": [
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Realme_C33.png/500px-Realme_C33.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Realme_C33.png/250px-Realme_C33.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Realme C33",
+      "credit": "Issuial, CC BY 4.0 via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Realme_C33.png",
+      "license": "CC BY 4.0"
+    }
+  ],
   "specs": {
     "Launch": {
       "Announced / released": "2022-09-12",
@@ -82,8 +91,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Realme C33",
-    "revid": 1371776229
+    "revid": 1386066411
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "auto": true
 }
