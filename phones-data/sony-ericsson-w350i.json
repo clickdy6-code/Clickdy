@@ -6,7 +6,16 @@
   "announced": "",
   "released": "",
   "price": {},
-  "images": [],
+  "images": [
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sony_Ericsson_w350i.JPG/500px-Sony_Ericsson_w350i.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sony_Ericsson_w350i.JPG/250px-Sony_Ericsson_w350i.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Sony Ericsson W350i",
+      "credit": "jek-shayh, Public domain via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_w350i.JPG",
+      "license": "Public domain"
+    }
+  ],
   "specs": {
     "Launch": {
       "Series": "Walkman"
@@ -58,6 +67,6 @@
     "title": "Sony Ericsson W350i",
     "revid": 1361535629
   },
-  "updated": "2026-11-04",
+  "updated": "2026-12-19",
   "auto": true
 }

@@ -253,23 +253,29 @@
     "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Xiaomi_18_Fold_%2802%29.jpg/250px-Xiaomi_18_Fold_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": 2026,
     "d": "2026-09-07",
-    "sc": 85,
+    "sc": 91,
     "sub": [
-      95,
-      null,
-      null,
+      97,
+      100,
+      94,
       96,
       38
     ],
     "p": null,
     "pk": null,
     "k": {
+      "display_in": 7.58,
+      "display_type": "LTPO AMOLED",
+      "refresh_hz": 120,
+      "peak_nits": 4000,
       "chipset": "Xring O3 chip",
       "ram": 16,
-      "sto": 512,
+      "sto": 1024,
+      "main_mp": 200,
       "battery_mah": 6000,
       "wired_w": 67,
       "wireless_w": 67,
+      "weight_g": 219,
       "five_g": true,
       "os": "Android 17"
     }
@@ -37091,7 +37097,7 @@
     "p": null,
     "pk": null,
     "k": {
-      "weight_g": 360,
+      "weight_g": 303,
       "five_g": true,
       "os": "Android 9.0"
     }
@@ -39487,7 +39493,7 @@
     "b": "Sony Ericsson",
     "bs": "sony-ericsson",
     "n": "W350i",
-    "i": "",
+    "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sony_Ericsson_w350i.JPG/250px-Sony_Ericsson_w350i.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "y": null,
     "d": "",
     "sc": 27,

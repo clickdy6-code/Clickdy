@@ -21,21 +21,21 @@
       "Successor": "Titan Pocket / Titan Slim / Titan 2"
     },
     "Network": {
-      "Technology": "2G, 3G, 4G and, on Titan 2, 5G"
+      "Technology": "2G, 3G, 4G and, on Titan 2 and Titan 2 Elite, 5G"
     },
     "Body": {
       "Form factor": "Bar",
       "Dimensions": "146.8×67.6×12.7 mm (Slim) – 153.6×92.5×16.7 mm (Titan)",
-      "Weight": "204–360 g"
+      "Weight": "163–303 g"
     },
     "Platform": {
-      "Operating system": "Android 9.0–15 (varies by model)"
+      "Operating system": "Android 9.0–16 (varies by model)"
     }
   },
   "key": {
     "os": "Android 9.0",
     "five_g": true,
-    "weight_g": 360
+    "weight_g": 303
   },
   "sources": [
     {
@@ -47,8 +47,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Unihertz Titan",
-    "revid": 1382450697
+    "revid": 1390820070
   },
-  "updated": "2026-11-04",
+  "updated": "2026-12-19",
   "auto": true
 }

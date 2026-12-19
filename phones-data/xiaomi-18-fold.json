@@ -24,7 +24,9 @@
       "Technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G"
     },
     "Body": {
-      "Form factor": "Phablet"
+      "Form factor": "Phablet",
+      "Dimensions": "Folded: 83.6 x 117.8 x 10.7 mm, Unfolded: 163.8 x 117.8 x 5.0 mm",
+      "Weight": "219 g (7.72 oz)"
     },
     "Platform": {
       "Operating system": "Android 17 with Xiaomi HyperOS",
@@ -33,7 +35,14 @@
     },
     "Memory": {
       "RAM": "12/16 GB RAM",
-      "Storage": "256/512 GB UFS 3.1"
+      "Storage": "256/512 GB/1 TB UFS 3.1"
+    },
+    "Display": {
+      "Display": "7.58 inches, LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 4000 nits (peak)"
+    },
+    "Cameras": {
+      "Rear camera": "200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS, 50 MP, f/2.8, 80mm (telephoto), PDAF, OIS, 3.x optical zoom, 50 MP, f/2.4, 17mm (ultrawide)",
+      "Front camera": "16 MP, f/2.2, 21mm (wide)"
     },
     "Battery": {
       "Battery": "6,000 mAh",
@@ -41,18 +50,29 @@
     }
   },
   "key": {
+    "display_in": 7.58,
+    "display_type": "LTPO AMOLED",
+    "refresh_hz": 120,
+    "peak_nits": 4000,
     "chipset": "Xring O3 chip",
     "ram_gb": [
       16
     ],
     "storage_gb": [
-      512
+      512,
+      1024
     ],
+    "main_mp": 200,
+    "cameras": 3,
+    "ois": true,
+    "telephoto": true,
+    "front_mp": 16,
     "battery_mah": 6000,
     "wireless_w": 67,
     "wired_w": 67,
     "os": "Android 17",
     "five_g": true,
+    "weight_g": 219,
     "year": 2026
   },
   "sources": [
@@ -65,8 +85,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Xiaomi 18 Fold",
-    "revid": 1381345528
+    "revid": 1385839286
   },
-  "updated": "2026-11-04",
+  "updated": "2026-12-19",
   "auto": true
 }
