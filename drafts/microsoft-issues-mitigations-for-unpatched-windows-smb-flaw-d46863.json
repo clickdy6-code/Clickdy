@@ -1,0 +1,19 @@
+{
+  "slug": "microsoft-issues-mitigations-for-unpatched-windows-smb-flaw-d46863",
+  "title": "Microsoft Issues Mitigations for Unpatched Windows SMB Flaw",
+  "excerpt": "Microsoft has released mitigations to address an unpatched vulnerability in the Windows Server Message Block protocol.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Microsoft",
+    "Windows",
+    "Cybersecurity",
+    "SMB"
+  ],
+  "body_html": "<p>Microsoft has alerted customers regarding an unpatched security vulnerability affecting the Server Message Block network file-sharing protocol in Windows systems.</p><p>According to the warning, the flaw can potentially allow malicious actors to read, modify, or delete shared files without requiring valid credentials.</p><p>While a permanent patch is not yet available, the company has shared recommended mitigations to help administrators secure their environments against possible exploitation.</p>",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "source_published": "2026-12-24T10:50:25+00:00",
+  "created_at": "2026-12-24T11:00:30.354233+00:00",
+  "status": "draft",
+  "flags": []
+}
