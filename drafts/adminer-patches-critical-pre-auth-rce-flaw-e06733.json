@@ -1,0 +1,19 @@
+{
+  "slug": "adminer-patches-critical-pre-auth-rce-flaw-e06733",
+  "title": "Adminer Patches Critical Pre-Auth RCE Flaw",
+  "excerpt": "Adminer version 6.3.4 fixes a critical pre-authentication remote code execution flaw, though the official Docker image remains vulnerable.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Cybersecurity",
+    "Vulnerability",
+    "Docker",
+    "Adminer"
+  ],
+  "body_html": "<p>Adminer has released version 6.3.4 to address a critical security flaw that allowed unauthenticated visitors to execute code on web servers through the login page.</p>\n<p>The vulnerability affects the PostgreSQL connection code of the database management tool. The maintainer rated the severity of the issue at 9.8 out of 10 in a security advisory.</p>\n<p>According to the advisory, the official Docker image for Adminer is affected because it currently ships with the vulnerable version.</p>",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "source_published": "2026-12-25T15:53:47+00:00",
+  "created_at": "2026-12-25T18:00:17.035739+00:00",
+  "status": "draft",
+  "flags": []
+}
