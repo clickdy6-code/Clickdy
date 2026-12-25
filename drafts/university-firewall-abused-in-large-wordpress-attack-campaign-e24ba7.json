@@ -1,0 +1,21 @@
+{
+  "slug": "university-firewall-abused-in-large-wordpress-attack-campaign-e24ba7",
+  "title": "University Firewall Abused in Large WordPress Attack Campaign",
+  "excerpt": "Researchers reveal a threat actor used an Indonesian university's firewall to scan over 351,000 WordPress sites.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Cybersecurity",
+    "WordPress",
+    "Firewall",
+    "Security"
+  ],
+  "body_html": "<p>Cybersecurity researchers have uncovered a large-scale campaign where an attacker utilized a university network's firewall as malicious infrastructure to target WordPress websites.</p><p>According to researchers Andrew Northern and colleagues from Censys, the activity involved scanning more than 351,000 sites. The specific infrastructure used in the attacks consists of a FreeBSD-based OPNsense firewall with the IP addresses 103.69.197.43 and 103.69.197.44, which belong to an Indonesian university network.</p><p>The findings highlight how threat actors can leverage legitimate institutional network devices to conceal their scanning activities and target widespread content management systems.</p>",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "source_published": "2026-12-25T18:28:52+00:00",
+  "created_at": "2026-12-25T22:30:11.779386+00:00",
+  "status": "draft",
+  "flags": [
+    "Numbers not found in the source (verify!): 197.43, 197.44"
+  ]
+}
