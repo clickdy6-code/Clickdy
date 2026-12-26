@@ -1,109 +1,379 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Clickdy Admin — News Drafts</title>
+<title>Clickdy Admin — Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#05070F; --panel:#0D1730; --panel-border:#1B2A4E; --teal:#2BE0C4; --teal-dim:rgba(43,224,196,.14);
-    --text:#EAF0F4; --muted:#7C8AAC; --red:#FF6B7A;
-    --glass:rgba(255,255,255,.045); --glass-border:rgba(255,255,255,.10); --hl:rgba(255,255,255,.28);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:radial-gradient(ellipse 60% 45% at 15% 5%,rgba(43,224,196,.07),transparent 60%),var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-height:100vh}
-  h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
-  button{font-family:inherit;cursor:pointer}
-  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 22px;border-bottom:1px solid var(--glass-border);background:var(--glass)}
-  .brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1rem}
-  .brand span{font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:.7rem;color:var(--teal);margin-left:8px;text-transform:uppercase;letter-spacing:.08em}
-  .actions{display:flex;align-items:center;gap:10px}
-  #status{font-family:'IBM Plex Mono',monospace;font-size:.7rem;color:var(--muted)}
-  .btn{padding:9px 16px;border-radius:9px;border:1px solid var(--panel-border);background:transparent;color:var(--text);font-size:.82rem;font-weight:600;transition:.15s}
-  .btn:hover{border-color:var(--teal);color:var(--teal)}
-  .btn.primary{background:var(--teal);border-color:var(--teal);color:#04231E}
-  .btn.primary:hover{box-shadow:0 0 24px rgba(43,224,196,.4);color:#04231E}
-  .btn.danger:hover{border-color:var(--red);color:var(--red)}
-  .btn:disabled{opacity:.5;pointer-events:none}
-  .panel{max-width:520px;margin:60px auto;padding:30px 28px;background:var(--glass);border:1px solid var(--glass-border);border-radius:20px;box-shadow:inset 0 1px 0 var(--hl),0 24px 60px rgba(0,0,0,.4)}
-  .panel h1{font-size:1.5rem;margin-bottom:8px}
-  .panel p.help{color:var(--muted);font-size:.84rem;line-height:1.6;margin-bottom:20px}
-  label{display:block;font-size:.72rem;font-family:'IBM Plex Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:14px 0 6px}
-  input,textarea,select{width:100%;background:rgba(13,23,48,.97);border:1px solid var(--glass-border);border-radius:10px;padding:11px 13px;color:var(--text);font-family:'Inter',sans-serif;font-size:.9rem;outline:none}
-  input:focus,textarea:focus,select:focus{border-color:var(--teal)}
-  textarea{resize:vertical;line-height:1.55}
-  .panel .btn{margin-top:22px;width:100%}
-  #workspace{display:grid;grid-template-columns:320px 1fr;min-height:calc(100vh - 62px)}
-  #list{border-right:1px solid var(--glass-border);overflow-y:auto;max-height:calc(100vh - 62px);padding:14px}
-  .list-head{font-family:'IBM Plex Mono',monospace;font-size:.7rem;color:var(--teal);text-transform:uppercase;letter-spacing:.08em;margin:4px 6px 12px}
-  .item{display:block;width:100%;text-align:left;padding:14px;margin-bottom:8px;background:var(--glass);border:1px solid var(--glass-border);border-radius:12px;color:var(--text);transition:.15s}
-  .item:hover{border-color:rgba(43,224,196,.4)}
-  .item.on{border-color:var(--teal);background:var(--teal-dim)}
-  .item .t{font-family:'Quicksand',sans-serif;font-weight:700;font-size:.9rem;line-height:1.35;margin-bottom:6px}
-  .item .m{font-family:'IBM Plex Mono',monospace;font-size:.64rem;color:var(--muted)}
-  #editor{padding:26px 30px;overflow-y:auto;max-height:calc(100vh - 62px)}
-  .empty{color:var(--muted);padding:80px 20px;text-align:center;line-height:1.7}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .srcline{margin:6px 0 4px;font-size:.82rem;color:var(--muted)}
-  .srcline a{color:var(--teal)}
-  .warn.flag{background:rgba(255,107,122,.08);border-color:rgba(255,107,122,.4);color:#FFB3BB}
-  .warn{margin:12px 0;padding:11px 14px;border-radius:10px;background:rgba(255,200,80,.08);border:1px solid rgba(255,200,80,.3);color:#F4D58D;font-size:.8rem;line-height:1.55}
-  iframe#preview{width:100%;height:340px;border:1px solid var(--glass-border);border-radius:12px;background:#0b1020}
-  .bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid var(--panel-border)}
-  #toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--panel);border:1px solid var(--teal);padding:11px 20px;border-radius:10px;font-size:.84rem;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:90vw}
-  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-  #toast.err{border-color:var(--red)}
-  [hidden]{display:none!important}
-  @media(max-width:860px){
-    #workspace{grid-template-columns:1fr}
-    #list{border-right:none;border-bottom:1px solid var(--glass-border);max-height:260px}
-    #editor{max-height:none}
-    .row{grid-template-columns:1fr}
-  }
+:root{
+  --bg:#070b14;--surface:#0d1422;--surface2:#111b2d;
+  --border:#1c2a40;--text:#f1f6ff;--muted:#8796ae;
+  --cyan:#2ee7df;--blue:#38a5ff;--green:#42d6a4;
+  --red:#ff7085;--yellow:#f5c66b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:radial-gradient(ellipse 650px 400px at 12% 0%,rgba(46,231,223,.07),transparent 70%),var(--bg);
+  color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh
+}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.topbar{
+  min-height:68px;padding:13px 26px;display:flex;align-items:center;
+  justify-content:space-between;gap:15px;flex-wrap:wrap;
+  background:rgba(13,20,34,.88);border-bottom:1px solid var(--border);
+  position:sticky;top:0;z-index:10;backdrop-filter:blur(18px)
+}
+.brand{font:700 20px 'Space Grotesk',sans-serif;letter-spacing:-.7px}
+.brand span{color:var(--cyan)}
+.admin-tag{
+  margin-left:10px;font:500 10px 'IBM Plex Mono',monospace;
+  letter-spacing:1.5px;color:var(--cyan);border:1px solid rgba(46,231,223,.25);
+  padding:5px 8px;border-radius:6px
+}
+.top-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#status{font:11px 'IBM Plex Mono',monospace;color:var(--muted)}
+.btn{
+  border:1px solid var(--border);background:var(--surface2);color:var(--text);
+  padding:9px 14px;border-radius:9px;font-size:12px;font-weight:700;transition:.2s
+}
+.btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#04221f}
+.btn.primary:hover{box-shadow:0 0 22px #2ee7df35;color:#04221f}
+.btn.danger:hover{border-color:var(--red);color:var(--red)}
+.btn:disabled{opacity:.5;pointer-events:none}
+.btn.small{padding:8px 11px;font-size:11px}
+.panel{
+  max-width:510px;margin:65px auto;padding:30px;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:18px;box-shadow:0 25px 70px #0006
+}
+.panel h1{font:700 25px 'Space Grotesk';margin-bottom:9px}
+.help{color:var(--muted);font-size:13px;line-height:1.7;margin-bottom:20px}
+label{
+  display:block;color:var(--muted);font:11px 'IBM Plex Mono',monospace;
+  letter-spacing:.6px;text-transform:uppercase;margin:15px 0 7px
+}
+input,textarea{
+  width:100%;background:#080f1d;color:var(--text);
+  border:1px solid var(--border);border-radius:9px;padding:12px;
+  outline:none;font-size:13px
+}
+input:focus,textarea:focus{border-color:var(--cyan)}
+textarea{resize:vertical;line-height:1.6}
+.panel .btn{width:100%;margin-top:20px}
+#workspace{max-width:1500px;margin:auto;padding:25px 28px 50px}
+.welcome{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:15px;flex-wrap:wrap;margin:8px 0 25px
+}
+.welcome h1{font:700 29px 'Space Grotesk';letter-spacing:-1px}
+.welcome p{font-size:13px;color:var(--muted);margin-top:6px}
+.updated{font:11px 'IBM Plex Mono',monospace;color:var(--muted)}
+.nav{
+  display:flex;gap:7px;flex-wrap:wrap;margin-bottom:22px;
+  border-bottom:1px solid var(--border);padding-bottom:13px
+}
+.nav button{
+  background:transparent;border:1px solid transparent;color:var(--muted);
+  border-radius:8px;padding:9px 15px;font-size:12px;font-weight:700
+}
+.nav button:hover{color:var(--text);background:var(--surface)}
+.nav button.active{
+  background:rgba(46,231,223,.1);border-color:#2ee7df40;color:var(--cyan)
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px
+}
+.stat{
+  position:relative;overflow:hidden;padding:19px;
+  background:linear-gradient(145deg,#111d30,#0c1422);
+  border:1px solid var(--border);border-radius:14px;min-height:125px
+}
+.stat:after{
+  content:"";position:absolute;width:100px;height:100px;border-radius:50%;
+  right:-40px;top:-45px;background:var(--glow,rgba(46,231,223,.09));filter:blur(3px)
+}
+.stat-label{font-size:11px;color:var(--muted);font-weight:700}
+.stat-value{font:700 31px 'Space Grotesk';margin-top:12px;letter-spacing:-1px}
+.stat-note{font-size:10px;color:var(--muted);margin-top:3px}
+.stat.cyan{--glow:#2ee7df20}.stat.blue{--glow:#38a5ff25}
+.stat.green{--glow:#42d6a420}.stat.yellow{--glow:#f5c66b20}
+.section-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:16px;margin-bottom:18px}
+.card{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:14px;padding:20px;min-width:0
+}
+.card-head{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:12px;flex-wrap:wrap;margin-bottom:17px
+}
+.card h2{font:600 16px 'Space Grotesk'}
+.sub{font-size:11px;color:var(--muted);margin-top:4px}
+.text-link{background:none;border:0;color:var(--cyan);font-size:11px;font-weight:700}
+.activity{display:flex;flex-direction:column}
+.activity-item{
+  display:grid;grid-template-columns:12px 1fr;gap:12px;
+  padding:12px 0;border-bottom:1px solid #ffffff0b
+}
+.activity-item:last-child{border:0}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);margin-top:5px;box-shadow:0 0 12px #2ee7df65}
+.activity-title{font-size:12px;font-weight:700;line-height:1.5}
+.activity-meta{font:10px 'IBM Plex Mono',monospace;color:var(--muted);margin-top:5px}
+.category-row{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;padding:11px 0;border-bottom:1px solid #ffffff0b
+}
+.category-row:last-child{border:0}
+.category-name{font-size:12px;font-weight:600}
+.category-count{
+  font:11px 'IBM Plex Mono',monospace;color:var(--cyan);
+  background:#2ee7df12;padding:5px 9px;border-radius:6px
+}
+.table-card{margin-top:17px}
+.table-tools{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:15px
+}
+.table-tools input{max-width:320px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th{
+  text-align:left;padding:12px 11px;background:#111b2b;
+  color:var(--muted);font:10px 'IBM Plex Mono',monospace;
+  text-transform:uppercase;letter-spacing:.5px
+}
+td{padding:13px 11px;border-bottom:1px solid #ffffff0b;font-size:12px;vertical-align:middle}
+tr:hover td{background:#ffffff04}
+.post-title{font-weight:700;max-width:390px;line-height:1.5}
+.post-category{
+  display:inline-block;padding:5px 8px;border-radius:6px;
+  background:#38a5ff13;color:#76bcff;font-size:10px;font-weight:700
+}
+.date{font:10px 'IBM Plex Mono',monospace;color:var(--muted);white-space:nowrap}
+.live-link{color:var(--cyan);text-decoration:none;font-size:11px;font-weight:700}
+.live-link:hover{text-decoration:underline}
+.empty{
+  color:var(--muted);text-align:center;padding:40px 15px;
+  font-size:12px;line-height:1.8
+}
+#draftLayout{display:grid;grid-template-columns:370px minmax(0,1fr);gap:16px}
+#list{max-height:calc(100vh - 200px);overflow:auto}
+.list-head{
+  color:var(--cyan);font:11px 'IBM Plex Mono',monospace;
+  letter-spacing:.7px;text-transform:uppercase;margin:3px 3px 13px
+}
+.bulk-toolbar{
+  display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px;
+  padding:12px;background:#080f1d;border:1px solid var(--border);
+  border-radius:10px
+}
+.bulk-toolbar .btn{flex:1 1 auto}
+.selection-count{
+  width:100%;font:10px 'IBM Plex Mono',monospace;color:var(--muted);
+  padding:2px 2px 4px
+}
+.draft-item{
+  display:grid;grid-template-columns:24px minmax(0,1fr);
+  align-items:start;gap:9px;margin-bottom:8px;padding:12px;
+  background:var(--surface2);border:1px solid var(--border);
+  border-radius:10px
+}
+.draft-item.on{border-color:var(--cyan);background:#2ee7df10}
+.draft-check{
+  width:17px;height:17px;margin:3px 0 0;accent-color:var(--cyan);
+  cursor:pointer
+}
+.draft-open{
+  display:block;width:100%;text-align:left;background:none;
+  border:0;color:var(--text);min-width:0
+}
+.draft-open .t{font-size:12px;font-weight:700;line-height:1.5;margin-bottom:6px}
+.draft-open .m{font:10px 'IBM Plex Mono',monospace;color:var(--muted)}
+.draft-open:hover .t{color:var(--cyan)}
+#editor{min-width:0}
+.srcline{font-size:12px;color:var(--muted);margin-bottom:12px}
+.srcline a{color:var(--cyan)}
+.warn{
+  margin:12px 0;padding:11px 13px;border-radius:9px;
+  background:#f5c66b0d;border:1px solid #f5c66b40;
+  color:#f4d58d;font-size:11px;line-height:1.6
+}
+.warn.flag{background:#ff708510;border-color:#ff708550;color:#ffb0bb}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+iframe#preview{
+  width:100%;height:320px;border:1px solid var(--border);
+  border-radius:10px;background:#0b1020
+}
+.bar{
+  display:flex;gap:9px;flex-wrap:wrap;margin-top:20px;
+  padding-top:17px;border-top:1px solid var(--border)
+}
+#toast{
+  position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);
+  background:var(--surface2);border:1px solid var(--cyan);
+  padding:12px 18px;border-radius:10px;font-size:12px;
+  opacity:0;pointer-events:none;transition:.25s;z-index:50;
+  max-width:90vw;box-shadow:0 10px 35px #0008
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toast.err{border-color:var(--red)}
+[hidden]{display:none!important}
+@media(max-width:950px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .section-grid{grid-template-columns:1fr}
+  #draftLayout{grid-template-columns:1fr}
+  #list{max-height:420px}
+}
+@media(max-width:560px){
+  .topbar{padding:12px 15px}
+  #workspace{padding:20px 14px 40px}
+  .welcome h1{font-size:24px}
+  .stats{gap:9px}
+  .stat{padding:14px;min-height:110px}
+  .stat-value{font-size:26px}
+  .row{grid-template-columns:1fr}
+  .card{padding:15px}
+}
 </style>
 </head>
 <body>
 
-<div class="topbar">
-  <div class="brand">CLICKDY<span>admin</span></div>
-  <div class="actions">
-    <span id="status"></span>
-    <button class="btn" id="reloadBtn" hidden>Refresh</button>
+<header class="topbar">
+  <div class="brand">CLICKDY<span>.</span><span class="admin-tag">ADMIN PANEL</span></div>
+  <div class="top-actions">
+    <span id="status">Not connected</span>
+    <button class="btn" id="reloadBtn" hidden>↻ Refresh</button>
     <button class="btn" id="logoutBtn" hidden>Disconnect</button>
   </div>
-</div>
+</header>
 
 <section class="panel" id="connectPanel">
-  <h1>Connect to your site</h1>
-  <p class="help">
-    Yahan se aap AI-drafted news ko review karke publish ya reject kar sakte hain.
-    Token sirf is browser mein save hota hai — kisi aur server ko nahi bheja jata.
-  </p>
-  <label for="cRepo">GitHub repository (username/repo)</label>
-  <input id="cRepo" placeholder="yourname/clickdy-website" autocomplete="off">
+  <h1>Welcome back.</h1>
+  <p class="help">Connect your Clickdy GitHub repository to manage news drafts and view your publishing dashboard. Your access token is stored only in this browser.</p>
+  <label for="cRepo">GitHub repository</label>
+  <input id="cRepo" placeholder="clickdy6-code/Clickdy" autocomplete="off">
   <label for="cBranch">Branch</label>
   <input id="cBranch" value="main" autocomplete="off">
   <label for="cToken">GitHub access token</label>
   <input id="cToken" type="password" placeholder="github_pat_..." autocomplete="off">
-  <button class="btn primary" id="connectBtn">Connect</button>
+  <button class="btn primary" id="connectBtn">Connect to Clickdy →</button>
 </section>
 
-<section id="workspace" hidden>
-  <aside id="list"></aside>
-  <div id="editor"></div>
-</section>
+<main id="workspace" hidden>
+  <div class="welcome">
+    <div>
+      <h1>Dashboard Overview</h1>
+      <p>Your Clickdy publishing workspace at a glance.</p>
+    </div>
+    <div class="updated" id="lastUpdated">Waiting for data…</div>
+  </div>
+
+  <nav class="nav">
+    <button class="active" data-tab="overview">Overview</button>
+    <button data-tab="published">Published Posts</button>
+    <button data-tab="drafts">Draft Manager <span id="draftNavCount"></span></button>
+  </nav>
+
+  <section id="overviewTab">
+    <div class="stats">
+      <div class="stat cyan">
+        <div class="stat-label">TOTAL PUBLISHED POSTS</div>
+        <div class="stat-value" id="totalPosts">—</div>
+        <div class="stat-note">Articles in your posts folder</div>
+      </div>
+      <div class="stat blue">
+        <div class="stat-label">PENDING DRAFTS</div>
+        <div class="stat-value" id="totalDrafts">—</div>
+        <div class="stat-note">Waiting for review</div>
+      </div>
+      <div class="stat green">
+        <div class="stat-label">PUBLISHED TODAY</div>
+        <div class="stat-value" id="todayPosts">—</div>
+        <div class="stat-note">Based on publication date</div>
+      </div>
+      <div class="stat yellow">
+        <div class="stat-label">CATEGORIES</div>
+        <div class="stat-value" id="totalCategories">—</div>
+        <div class="stat-note">Categories with published posts</div>
+      </div>
+    </div>
+
+    <div class="section-grid">
+      <section class="card">
+        <div class="card-head">
+          <div><h2>Recent Publishing Activity</h2><p class="sub">Your latest published articles</p></div>
+          <button class="text-link" data-go="published">View all →</button>
+        </div>
+        <div class="activity" id="recentActivity"></div>
+      </section>
+      <section class="card">
+        <div class="card-head">
+          <div><h2>Post Categories</h2><p class="sub">Published article distribution</p></div>
+        </div>
+        <div id="categoryList"></div>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="card-head">
+        <div><h2>Latest Published Posts</h2><p class="sub">Recently added to your website</p></div>
+        <button class="text-link" data-go="published">All published posts →</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Article</th><th>Category</th><th>Published</th><th>Website</th></tr></thead>
+          <tbody id="recentTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <section id="publishedTab" hidden>
+    <section class="card table-card">
+      <div class="card-head">
+        <div><h2>All Published Posts</h2><p class="sub" id="publishedSub">Complete publishing record from GitHub</p></div>
+      </div>
+      <div class="table-tools">
+        <input id="publishedSearch" placeholder="Search by title or category…">
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Article title</th><th>Category</th><th>Publication date & time</th><th>Live page</th></tr></thead>
+          <tbody id="publishedTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <section id="draftsTab" hidden>
+    <div id="draftLayout">
+      <aside class="card" id="list"></aside>
+      <section class="card" id="editor">
+        <div class="empty">Select a draft from the left side to review it.</div>
+      </section>
+    </div>
+  </section>
+</main>
 
 <div id="toast"></div>
 
 <script>
+'use strict';
+
 const LS_KEY = 'clickdy_admin_cfg_v1';
 let cfg = null;
 let drafts = [];
+let posts = [];
 let current = null;
+let activeTab = 'overview';
+let selectedDrafts = new Set();
+let bulkRunning = false;
+
 const $ = id => document.getElementById(id);
 const enc = encodeURIComponent;
 
@@ -112,7 +382,7 @@ function toast(msg, isErr){
   t.textContent = msg;
   t.className = 'show' + (isErr ? ' err' : '');
   clearTimeout(toast._t);
-  toast._t = setTimeout(() => t.className = '', isErr ? 6000 : 3200);
+  toast._t = setTimeout(() => t.className = '', isErr ? 8000 : 3500);
 }
 function setStatus(s){ $('status').textContent = s || ''; }
 
@@ -125,226 +395,659 @@ function toB64(str){
 
 async function gh(path, opts = {}){
   const headers = {
-    'Authorization': 'Bearer ' + cfg.token,
-    'Accept': opts.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json',
-    'X-GitHub-Api-Version': '2022-11-28'
+    'Authorization':'Bearer '+cfg.token,
+    'Accept':opts.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json',
+    'X-GitHub-Api-Version':'2022-11-28'
   };
-  if (opts.body) headers['Content-Type'] = 'application/json';
-  return fetch('https://api.github.com/repos/' + cfg.repo + path, { method: opts.method || 'GET', headers, body: opts.body });
+  if(opts.body) headers['Content-Type'] = 'application/json';
+  return fetch('https://api.github.com/repos/'+cfg.repo+path,{
+    method:opts.method || 'GET',headers,body:opts.body
+  });
 }
 
-// retry on 409 (two commits at the same moment)
-async function ghWrite(path, method, payload){
+async function ghWrite(path,method,payload){
   let res;
-  for (let i = 0; i < 4; i++){
-    res = await gh(path, { method, body: JSON.stringify(payload) });
-    if (res.status !== 409) break;
-    await new Promise(r => setTimeout(r, 900 * (i + 1)));
+  for(let i=0;i<4;i++){
+    res=await gh(path,{method,body:JSON.stringify(payload)});
+    if(res.status!==409) break;
+    await new Promise(r=>setTimeout(r,900*(i+1)));
   }
   return res;
 }
 
-async function loadDrafts(){
-  setStatus('Loading drafts…');
-  const res = await gh('/contents/drafts?ref=' + enc(cfg.branch));
-  if (res.status === 401 || res.status === 403) throw new Error('Token rejected. It needs "Contents: Read and write" on this repository.');
-  if (res.status === 404){
-    if ((await gh('')).status === 404) throw new Error('Repository or branch not found. Check "username/repo" and the token\'s repository access.');
-    drafts = []; render(); return;
-  }
-  if (!res.ok) throw new Error('GitHub error ' + res.status);
-  const items = (await res.json()).filter(i => i.type === 'file' && i.name.endsWith('.json'));
-  const out = [];
-  for (let i = 0; i < items.length; i += 6){
-    const got = await Promise.all(items.slice(i, i + 6).map(async it => {
-      const r = await gh('/contents/' + it.path + '?ref=' + enc(cfg.branch), { raw: true });
-      if (!r.ok) return null;
-      try { return { name: it.name, path: it.path, sha: it.sha, data: JSON.parse(await r.text()) }; }
-      catch (e) { return null; }
+async function readFolder(folder){
+  const res=await gh('/contents/'+folder+'?ref='+enc(cfg.branch));
+  if(res.status===404) return [];
+  if(res.status===401 || res.status===403)
+    throw new Error('GitHub permission issue. Check your token permissions.');
+  if(!res.ok) throw new Error('Could not load '+folder+' (GitHub '+res.status+').');
+
+  const items=await res.json();
+  if(!Array.isArray(items)) return [];
+
+  const files=items.filter(i=>i.type==='file' && i.name.endsWith('.json'));
+  const out=[];
+
+  for(let i=0;i<files.length;i+=6){
+    const group=await Promise.all(files.slice(i,i+6).map(async it=>{
+      const r=await gh('/contents/'+it.path+'?ref='+enc(cfg.branch),{raw:true});
+      if(!r.ok) return null;
+      try{
+        return {name:it.name,path:it.path,sha:it.sha,data:JSON.parse(await r.text())};
+      }catch(e){return null;}
     }));
-    out.push(...got.filter(Boolean));
+    out.push(...group.filter(Boolean));
   }
-  out.sort((a, b) => (b.data.created_at || '').localeCompare(a.data.created_at || ''));
-  drafts = out;
-  if (current) current = drafts.find(d => d.path === current.path) || null;
-  render();
+  return out;
 }
 
-function ago(iso){
-  if (!iso) return '';
-  const m = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
-  if (m < 60) return m + ' min ago';
-  if (m < 1440) return Math.round(m / 60) + ' h ago';
-  return Math.round(m / 1440) + ' d ago';
+function postDate(p){
+  return p.published_at || p.created_at || p.updated_at || '';
+}
+function validDate(value){
+  if(!value) return null;
+  const d=new Date(value);
+  return Number.isNaN(d.getTime()) ? null : d;
+}
+function formatDate(value){
+  const d=validDate(value);
+  if(!d) return 'Date unavailable';
+  return d.toLocaleString(undefined,{
+    year:'numeric',month:'short',day:'2-digit',
+    hour:'2-digit',minute:'2-digit',second:'2-digit'
+  });
+}
+function ago(value){
+  const d=validDate(value);
+  if(!d) return '';
+  const m=Math.max(0,Math.round((Date.now()-d.getTime())/60000));
+  if(m<60) return m+' min ago';
+  if(m<1440) return Math.round(m/60)+' h ago';
+  return Math.round(m/1440)+' d ago';
+}
+function sortedPosts(){
+  return [...posts].sort((a,b)=>{
+    const da=validDate(postDate(a.data));
+    const db=validDate(postDate(b.data));
+    return (db?db.getTime():0)-(da?da.getTime():0);
+  });
+}
+function liveUrl(p){
+  const slug=p.slug || p.data?.slug || p.name?.replace(/\.json$/,'');
+  return 'https://clickdy.vercel.app/blog/'+encodeURIComponent(slug)+'/';
+}
+function emptyRow(cols,message){
+  return '<tr><td colspan="'+cols+'"><div class="empty">'+message+'</div></td></tr>';
 }
 
-function render(){
-  setStatus(drafts.length + ' draft' + (drafts.length === 1 ? '' : 's') + ' waiting');
-  const list = $('list');
-  list.innerHTML = '';
-  const head = document.createElement('div');
-  head.className = 'list-head';
-  head.textContent = 'Waiting for approval (' + drafts.length + ')';
+async function loadAll(){
+  setStatus('Loading your dashboard…');
+  const results=await Promise.all([
+    readFolder('drafts'),
+    readFolder('posts')
+  ]);
+  drafts=results[0];
+  posts=results[1];
+  drafts.sort((a,b)=>(b.data.created_at||'').localeCompare(a.data.created_at||''));
+  posts=posts.filter(p=>p.data && p.data.status!=='draft');
+  posts.sort((a,b)=>(postDate(b.data)||'').localeCompare(postDate(a.data)||''));
+  if(current) current=drafts.find(d=>d.path===current.path)||null;
+  selectedDrafts=new Set([...selectedDrafts].filter(path=>drafts.some(d=>d.path===path)));
+  renderAll();
+  setStatus('Connected · '+cfg.repo);
+  $('lastUpdated').textContent='Updated '+new Date().toLocaleTimeString();
+}
+
+function renderAll(){
+  $('totalPosts').textContent=posts.length.toLocaleString();
+  $('totalDrafts').textContent=drafts.length.toLocaleString();
+
+  const today=new Date();
+  const todayCount=posts.filter(p=>{
+    const d=validDate(postDate(p.data));
+    return d && d.getFullYear()===today.getFullYear() &&
+      d.getMonth()===today.getMonth() && d.getDate()===today.getDate();
+  }).length;
+  $('todayPosts').textContent=todayCount.toLocaleString();
+
+  const categories={};
+  posts.forEach(p=>{
+    const c=p.data.category || 'Uncategorized';
+    categories[c]=(categories[c]||0)+1;
+  });
+  $('totalCategories').textContent=Object.keys(categories).length;
+  $('draftNavCount').textContent=' ('+drafts.length+')';
+
+  renderActivity();
+  renderCategories(categories);
+  renderRecentTable();
+  renderPublishedTable();
+  renderDrafts();
+}
+
+function renderActivity(){
+  const host=$('recentActivity');
+  const latest=sortedPosts().slice(0,6);
+  host.innerHTML='';
+  if(!latest.length){
+    host.innerHTML='<div class="empty">No published articles found yet.</div>';
+    return;
+  }
+  latest.forEach(p=>{
+    const d=p.data;
+    const item=document.createElement('div');
+    item.className='activity-item';
+    const dot=document.createElement('div');dot.className='dot';
+    const content=document.createElement('div');
+    const title=document.createElement('div');title.className='activity-title';
+    title.textContent=d.title||p.name;
+    const meta=document.createElement('div');meta.className='activity-meta';
+    meta.textContent=(d.category||'Uncategorized')+' · '+formatDate(postDate(d));
+    content.append(title,meta);item.append(dot,content);host.appendChild(item);
+  });
+}
+
+function renderCategories(categories){
+  const host=$('categoryList');
+  host.innerHTML='';
+  const entries=Object.entries(categories).sort((a,b)=>b[1]-a[1]);
+  if(!entries.length){
+    host.innerHTML='<div class="empty">Category information will appear here.</div>';
+    return;
+  }
+  entries.slice(0,10).forEach(([name,count])=>{
+    const row=document.createElement('div');row.className='category-row';
+    const n=document.createElement('span');n.className='category-name';n.textContent=name;
+    const c=document.createElement('span');c.className='category-count';c.textContent=count+' posts';
+    row.append(n,c);host.appendChild(row);
+  });
+}
+
+function addPostRow(tbody,p){
+  const d=p.data;
+  const tr=document.createElement('tr');
+
+  const title=document.createElement('td');
+  const titleText=document.createElement('div');
+  titleText.className='post-title';titleText.textContent=d.title||p.name;
+  title.appendChild(titleText);
+
+  const category=document.createElement('td');
+  const tag=document.createElement('span');tag.className='post-category';
+  tag.textContent=d.category||'Uncategorized';category.appendChild(tag);
+
+  const date=document.createElement('td');
+  date.className='date';date.textContent=formatDate(postDate(d));
+
+  const linkCell=document.createElement('td');
+  const link=document.createElement('a');
+  link.className='live-link';link.href=liveUrl(p);
+  link.target='_blank';link.rel='noopener noreferrer';
+  link.textContent='Open article ↗';
+  linkCell.appendChild(link);
+
+  tr.append(title,category,date,linkCell);
+  tbody.appendChild(tr);
+}
+
+function renderRecentTable(){
+  const tbody=$('recentTable');tbody.innerHTML='';
+  const latest=sortedPosts().slice(0,5);
+  if(!latest.length){tbody.innerHTML=emptyRow(4,'No published posts yet.');return;}
+  latest.forEach(p=>addPostRow(tbody,p));
+}
+
+function renderPublishedTable(){
+  const tbody=$('publishedTable');tbody.innerHTML='';
+  const query=($('publishedSearch').value||'').trim().toLowerCase();
+  const filtered=sortedPosts().filter(p=>{
+    const d=p.data;
+    return (d.title||'').toLowerCase().includes(query) ||
+      (d.category||'').toLowerCase().includes(query);
+  });
+  $('publishedSub').textContent=filtered.length+' published article(s) found';
+  if(!filtered.length){
+    tbody.innerHTML=emptyRow(4,posts.length?'No matching posts found.':'No published posts found.');
+    return;
+  }
+  filtered.forEach(p=>addPostRow(tbody,p));
+}
+
+function showTab(tab){
+  activeTab=tab;
+  ['overview','published','drafts'].forEach(name=>{
+    $(name+'Tab').hidden=name!==tab;
+  });
+  document.querySelectorAll('.nav button').forEach(b=>{
+    b.classList.toggle('active',b.dataset.tab===tab);
+  });
+  if(tab==='drafts') renderDrafts();
+  if(tab==='published') renderPublishedTable();
+}
+
+function updateSelectionCount(){
+  const count=selectedDrafts.size;
+  const el=$('selectionCount');
+  if(el)el.textContent=count+' of '+drafts.length+' draft(s) selected';
+  const all=$('selectAllDrafts');
+  if(all){
+    all.textContent=drafts.length && count===drafts.length?'Deselect All':'Select All';
+  }
+  document.querySelectorAll('.draft-check').forEach(ch=>{
+    ch.checked=selectedDrafts.has(ch.dataset.path);
+  });
+  document.querySelectorAll('.draft-item').forEach(item=>{
+    item.classList.toggle('on',selectedDrafts.has(item.dataset.path));
+  });
+}
+
+function renderDrafts(){
+  const list=$('list');list.innerHTML='';
+
+  const head=document.createElement('div');head.className='list-head';
+  head.textContent='Draft Manager · '+drafts.length;
   list.appendChild(head);
-  if (!drafts.length){
-    const e = document.createElement('div');
-    e.className = 'empty';
-    e.textContent = 'No drafts right now. New ones appear automatically as news is detected.';
+
+  const toolbar=document.createElement('div');
+  toolbar.className='bulk-toolbar';
+  toolbar.innerHTML=`
+    <div class="selection-count" id="selectionCount">0 of ${drafts.length} draft(s) selected</div>
+    <button class="btn small" id="selectAllDrafts">Select All</button>
+    <button class="btn small danger" id="deleteSelectedBtn">Delete Selected</button>
+    <button class="btn small danger" id="deleteAllBtn">Delete All</button>
+    <button class="btn small primary" id="publishSelectedBtn">Publish Selected</button>
+  `;
+  list.appendChild(toolbar);
+
+  $('selectAllDrafts').onclick=()=>{
+    if(selectedDrafts.size===drafts.length && drafts.length){
+      selectedDrafts.clear();
+    }else{
+      selectedDrafts=new Set(drafts.map(d=>d.path));
+    }
+    updateSelectionCount();
+  };
+  $('deleteSelectedBtn').onclick=()=>bulkDelete(false);
+  $('deleteAllBtn').onclick=()=>bulkDelete(true);
+  $('publishSelectedBtn').onclick=()=>bulkPublish();
+
+  if(!drafts.length){
+    const e=document.createElement('div');e.className='empty';
+    e.textContent='No drafts right now. New drafts appear here when available.';
     list.appendChild(e);
   }
-  drafts.forEach(d => {
-    const b = document.createElement('button');
-    b.className = 'item' + (current && current.path === d.path ? ' on' : '');
-    const t = document.createElement('div'); t.className = 't'; t.textContent = d.data.title || '(untitled)';
-    const m = document.createElement('div'); m.className = 'm';
-    m.textContent = [d.data.category, d.data.source_name, ago(d.data.created_at)].filter(Boolean).join(' · ');
-    b.append(t, m);
-    b.onclick = () => { current = d; render(); };
-    list.appendChild(b);
+
+  drafts.forEach(d=>{
+    const item=document.createElement('div');
+    item.className='draft-item';
+    item.dataset.path=d.path;
+
+    const check=document.createElement('input');
+    check.type='checkbox';
+    check.className='draft-check';
+    check.dataset.path=d.path;
+    check.checked=selectedDrafts.has(d.path);
+    check.setAttribute('aria-label','Select '+(d.data.title||'draft'));
+    check.onchange=()=>{
+      if(check.checked)selectedDrafts.add(d.path);
+      else selectedDrafts.delete(d.path);
+      updateSelectionCount();
+    };
+
+    const open=document.createElement('button');
+    open.className='draft-open';
+    open.type='button';
+    const t=document.createElement('div');t.className='t';
+    t.textContent=d.data.title||'(untitled)';
+    const m=document.createElement('div');m.className='m';
+    m.textContent=[d.data.category,d.data.source_name,ago(d.data.created_at)].filter(Boolean).join(' · ');
+    open.append(t,m);
+    open.onclick=()=>{current=d;renderDrafts();renderEditor();};
+
+    item.append(check,open);
+    list.appendChild(item);
   });
+
+  updateSelectionCount();
   renderEditor();
 }
 
 function renderEditor(){
-  const ed = $('editor');
-  ed.innerHTML = '';
-  if (!current){
-    const e = document.createElement('div');
-    e.className = 'empty';
-    e.textContent = drafts.length ? 'Left side se koi draft select karein.' : 'Abhi koi draft nahi hai.';
-    ed.appendChild(e);
-    return;
+  const ed=$('editor');ed.innerHTML='';
+  if(!current){
+    const e=document.createElement('div');e.className='empty';
+    e.textContent=drafts.length?'Select a draft from the left side to review it.':'No drafts waiting for approval.';
+    ed.appendChild(e);return;
   }
-  const d = current.data;
-  ed.innerHTML = `
-    <div class="srcline">Source: <b id="sName"></b> — <a id="sLink" target="_blank" rel="noopener noreferrer">open the original article</a></div>
-    <div class="warn">Publish karne se pehle original article se facts check kar lein (naam, numbers, dates). AI se galti ho sakti hai.</div>
+  const d=current.data;
+  ed.innerHTML=`
+    <div class="srcline">Source: <b id="sName"></b> — <a id="sLink" target="_blank" rel="noopener noreferrer">Open original article ↗</a></div>
+    <div class="warn">Before publishing, verify names, dates and numbers against the original source. AI-generated content can contain mistakes.</div>
     <div class="warn flag" id="flagBox" hidden></div>
-    <label>Title</label><input id="fTitle">
+    <label>Article title</label><input id="fTitle">
     <div class="row">
       <div><label>Category</label><input id="fCat"></div>
       <div><label>Tags (comma separated)</label><input id="fTags"></div>
     </div>
-    <label>Short excerpt (max 160 chars)</label><textarea id="fExc" rows="2" maxlength="200"></textarea>
-    <label>Article body (HTML: p, h2, ul, li, strong, em)</label><textarea id="fBody" rows="12"></textarea>
-    <label>Preview</label>
-    <iframe id="preview" sandbox=""></iframe>
+    <label>Short excerpt</label><textarea id="fExc" rows="2" maxlength="200"></textarea>
+    <label>Article body (HTML)</label><textarea id="fBody" rows="12"></textarea>
+    <label>Preview</label><iframe id="preview" sandbox=""></iframe>
     <div class="bar">
-      <button class="btn primary" id="pubBtn">Publish</button>
-      <button class="btn danger" id="rejBtn">Reject (delete)</button>
+      <button class="btn primary" id="pubBtn">Publish Article</button>
+      <button class="btn danger" id="rejBtn">Reject / Delete</button>
     </div>`;
-  $('sName').textContent = d.source_name || 'Unknown';
-  if (d.flags && d.flags.length){ $('flagBox').textContent = '⚠ ' + d.flags.join(' | '); $('flagBox').hidden = false; }
-  if (d.source_url && /^https?:\/\//i.test(d.source_url)) $('sLink').href = d.source_url; else $('sLink').removeAttribute('href');
-  $('fTitle').value = d.title || '';
-  $('fCat').value = d.category || '';
-  $('fTags').value = (d.tags || []).join(', ');
-  $('fExc').value = d.excerpt || '';
-  $('fBody').value = d.body_html || '';
-  const upd = () => {
-    // Sandboxed iframe (no scripts, no access to this page or your token)
-    $('preview').srcdoc = '<style>body{font:16px/1.7 system-ui,sans-serif;background:#0b1020;color:#dbe4ee;padding:18px}h1{font-size:1.5rem;margin-bottom:6px}h2{color:#2BE0C4}p.x{color:#8a97b5}</style><h1></h1><p class="x"></p>'.replace('<h1></h1>', '<h1>' + esc($('fTitle').value) + '</h1>').replace('<p class="x"></p>', '<p class="x">' + esc($('fExc').value) + '</p>') + $('fBody').value;
+
+  $('sName').textContent=d.source_name||'Unknown';
+  if(d.flags&&d.flags.length){
+    $('flagBox').textContent='⚠ '+d.flags.join(' | ');
+    $('flagBox').hidden=false;
+  }
+  if(d.source_url&&/^https?:\/\//i.test(d.source_url)) $('sLink').href=d.source_url;
+  else $('sLink').removeAttribute('href');
+
+  $('fTitle').value=d.title||'';
+  $('fCat').value=d.category||'';
+  $('fTags').value=(d.tags||[]).join(', ');
+  $('fExc').value=d.excerpt||'';
+  $('fBody').value=d.body_html||'';
+
+  const upd=()=>{
+    $('preview').srcdoc=
+      '<style>body{font:16px/1.7 system-ui;background:#0b1020;color:#dbe4ee;padding:18px}h1{font-size:1.5rem}h2{color:#2BE0C4}p.x{color:#8a97b5}</style>'+
+      '<h1>'+esc($('fTitle').value)+'</h1>'+
+      '<p class="x">'+esc($('fExc').value)+'</p>'+
+      $('fBody').value;
   };
-  ['fTitle','fExc','fBody'].forEach(id => $(id).addEventListener('input', debounce(upd, 250)));
+  ['fTitle','fExc','fBody'].forEach(id=>$(id).addEventListener('input',debounce(upd,250)));
   upd();
-  $('pubBtn').onclick = publish;
-  $('rejBtn').onclick = reject;
+  $('pubBtn').onclick=publish;
+  $('rejBtn').onclick=reject;
 }
 
-function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-function debounce(fn, ms){ let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
+function esc(s){
+  return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+}
+function debounce(fn,ms){
+  let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>fn(...a),ms);};
+}
 
-function busy(on){ ['pubBtn','rejBtn','reloadBtn'].forEach(id => { const b = $(id); if (b) b.disabled = on; }); }
+function busy(on){
+  ['pubBtn','rejBtn','reloadBtn','connectBtn','selectAllDrafts',
+   'deleteSelectedBtn','deleteAllBtn','publishSelectedBtn'].forEach(id=>{
+    const b=$(id);if(b)b.disabled=on;
+  });
+  bulkRunning=on;
+}
 
 async function publish(){
-  if (!current) return;
-  const title = $('fTitle').value.trim();
-  const body = $('fBody').value.trim();
-  if (!title || body.length < 100){ toast('Title aur article body zaroori hain.', true); return; }
-  if (!confirm('Is article ko website par publish karna hai?')) return;
-  const post = Object.assign({}, current.data, {
+  if(!current)return;
+  const title=$('fTitle').value.trim();
+  const body=$('fBody').value.trim();
+  if(!title||body.length<100){toast('Title aur article body zaroori hain.',true);return;}
+  if(!confirm('Is article ko website par publish karna hai?'))return;
+
+  const post=Object.assign({},current.data,{
     title,
-    category: $('fCat').value.trim() || 'Tech',
-    tags: $('fTags').value.split(',').map(s => s.trim()).filter(Boolean).slice(0, 5),
-    excerpt: $('fExc').value.trim().slice(0, 160),
-    body_html: body,
-    status: 'published',
-    published_at: new Date().toISOString()
+    category:$('fCat').value.trim()||'Tech',
+    tags:$('fTags').value.split(',').map(s=>s.trim()).filter(Boolean).slice(0,5),
+    excerpt:$('fExc').value.trim().slice(0,160),
+    body_html:body,
+    status:'published',
+    published_at:new Date().toISOString()
   });
   delete post.flags;
   busy(true);
-  try {
-    const postPath = 'posts/' + post.slug + '.json';
-    const existing = await gh('/contents/' + postPath + '?ref=' + enc(cfg.branch));
-    const payload = { message: 'publish: ' + title, content: toB64(JSON.stringify(post, null, 2)), branch: cfg.branch };
-    if (existing.ok) payload.sha = (await existing.json()).sha;
-    const put = await ghWrite('/contents/' + postPath, 'PUT', payload);
-    if (!put.ok) throw new Error('Publish failed (' + put.status + ').');
-    const del = await ghWrite('/contents/' + current.path, 'DELETE', { message: 'remove draft: ' + title, sha: current.sha, branch: cfg.branch });
-    drafts = drafts.filter(x => x !== current);
-    current = null;
-    render();
-    toast(del.ok ? 'Published! Blog 1-2 minute mein update ho jayega.' : 'Published, lekin draft file delete nahi hui — Refresh karein.');
-  } catch (err){
-    toast(err.message, true);
-  } finally { busy(false); }
+  try{
+    const postPath='posts/'+post.slug+'.json';
+    const existing=await gh('/contents/'+postPath+'?ref='+enc(cfg.branch));
+    const payload={
+      message:'publish: '+title,
+      content:toB64(JSON.stringify(post,null,2)),
+      branch:cfg.branch
+    };
+    if(existing.ok)payload.sha=(await existing.json()).sha;
+    const put=await ghWrite('/contents/'+postPath,'PUT',payload);
+    if(!put.ok)throw new Error('Publish failed ('+put.status+').');
+
+    const del=await ghWrite('/contents/'+current.path,'DELETE',{
+      message:'remove draft: '+title,sha:current.sha,branch:cfg.branch
+    });
+    current=null;
+    await loadAll();
+    toast(del.ok?'Published successfully! Website update may take a minute.':'Published, but draft deletion failed. Refresh to check.');
+  }catch(err){toast(err.message,true);}
+  finally{busy(false);}
 }
 
 async function reject(){
-  if (!current) return;
-  if (!confirm('Is draft ko delete karna hai? Ye dobara nahi aayega.')) return;
+  if(!current)return;
+  if(!confirm('Is draft ko permanently delete karna hai?'))return;
   busy(true);
-  try {
-    const del = await ghWrite('/contents/' + current.path, 'DELETE', { message: 'reject draft: ' + (current.data.title || ''), sha: current.sha, branch: cfg.branch });
-    if (!del.ok) throw new Error('Delete failed (' + del.status + ').');
-    drafts = drafts.filter(x => x !== current);
-    current = null;
-    render();
+  try{
+    const del=await ghWrite('/contents/'+current.path,'DELETE',{
+      message:'reject draft: '+(current.data.title||''),
+      sha:current.sha,branch:cfg.branch
+    });
+    if(!del.ok)throw new Error('Delete failed ('+del.status+').');
+    selectedDrafts.delete(current.path);
+    current=null;
+    await loadAll();
     toast('Draft deleted.');
-  } catch (err){
-    toast(err.message, true);
-  } finally { busy(false); }
+  }catch(err){toast(err.message,true);}
+  finally{busy(false);}
+}
+
+async function bulkDelete(deleteAll){
+  if(bulkRunning)return;
+  const targets=deleteAll
+    ? [...drafts]
+    : drafts.filter(d=>selectedDrafts.has(d.path));
+
+  if(!targets.length){
+    toast('Pehle drafts select karein.',true);
+    return;
+  }
+
+  const message=deleteAll
+    ? 'Kya aap waqai tamam '+targets.length+' pending drafts permanently delete karna chahte hain?'
+    : 'Kya aap '+targets.length+' selected draft(s) permanently delete karna chahte hain?';
+
+  if(!confirm(message+'\n\nYeh action undo nahi ho sakta.'))return;
+
+  busy(true);
+  let success=0;
+  let failed=0;
+  const failedNames=[];
+
+  try{
+    for(const draft of targets){
+      try{
+        const del=await ghWrite('/contents/'+draft.path,'DELETE',{
+          message:'bulk delete draft: '+(draft.data.title||draft.name),
+          sha:draft.sha,
+          branch:cfg.branch
+        });
+        if(!del.ok){
+          failed++;
+          failedNames.push(draft.data.title||draft.name);
+          continue;
+        }
+        success++;
+        selectedDrafts.delete(draft.path);
+        if(current&&current.path===draft.path)current=null;
+      }catch(e){
+        failed++;
+        failedNames.push(draft.data.title||draft.name);
+      }
+    }
+
+    await loadAll();
+    if(failed){
+      toast(success+' deleted, '+failed+' failed. Refresh and retry failed drafts.',true);
+    }else{
+      toast(success+' draft(s) deleted successfully.');
+    }
+  }catch(err){
+    toast('Bulk delete stopped: '+err.message,true);
+    try{await loadAll();}catch(e){}
+  }finally{
+    busy(false);
+  }
+}
+
+async function bulkPublish(){
+  if(bulkRunning)return;
+  const targets=drafts.filter(d=>selectedDrafts.has(d.path));
+
+  if(!targets.length){
+    toast('Pehle drafts select karein.',true);
+    return;
+  }
+
+  const invalid=targets.filter(d=>
+    !d.data.slug || !String(d.data.title||'').trim() ||
+    String(d.data.body_html||'').trim().length<100
+  );
+
+  if(invalid.length){
+    toast(invalid.length+' selected draft(s) missing title, slug or article body. Review them individually.',true);
+    return;
+  }
+
+  if(!confirm(
+    'Kya aap '+targets.length+' selected draft(s) publish karna chahte hain?\n\nBulk publish saved content use karega. Individual edits aur preview is action mein apply nahi honge.'
+  ))return;
+
+  busy(true);
+  let success=0;
+  let failed=0;
+
+  try{
+    for(const draft of targets){
+      const post=Object.assign({},draft.data,{
+        status:'published',
+        published_at:new Date().toISOString()
+      });
+      delete post.flags;
+
+      try{
+        const postPath='posts/'+post.slug+'.json';
+        const existing=await gh('/contents/'+postPath+'?ref='+enc(cfg.branch));
+        if(!existing.ok && existing.status!==404){
+          failed++;
+          continue;
+        }
+
+        const payload={
+          message:'bulk publish: '+post.title,
+          content:toB64(JSON.stringify(post,null,2)),
+          branch:cfg.branch
+        };
+        if(existing.ok)payload.sha=(await existing.json()).sha;
+
+        const put=await ghWrite('/contents/'+postPath,'PUT',payload);
+        if(!put.ok){
+          failed++;
+          continue;
+        }
+
+        const del=await ghWrite('/contents/'+draft.path,'DELETE',{
+          message:'remove published draft: '+post.title,
+          sha:draft.sha,
+          branch:cfg.branch
+        });
+
+        if(!del.ok){
+          failed++;
+          continue;
+        }
+
+        success++;
+        selectedDrafts.delete(draft.path);
+        if(current&&current.path===draft.path)current=null;
+      }catch(e){
+        failed++;
+      }
+    }
+
+    await loadAll();
+    if(failed){
+      toast(success+' published, '+failed+' failed. Refresh and check remaining drafts.',true);
+    }else{
+      toast(success+' article(s) published successfully!');
+    }
+  }catch(err){
+    toast('Bulk publish stopped: '+err.message,true);
+    try{await loadAll();}catch(e){}
+  }finally{
+    busy(false);
+  }
 }
 
 function showWorkspace(on){
-  $('workspace').hidden = !on;
-  $('connectPanel').hidden = on;
-  $('reloadBtn').hidden = !on;
-  $('logoutBtn').hidden = !on;
+  $('workspace').hidden=!on;
+  $('connectPanel').hidden=on;
+  $('reloadBtn').hidden=!on;
+  $('logoutBtn').hidden=!on;
 }
 
 async function connect(){
-  const repo = $('cRepo').value.trim().replace(/^https?:\/\/github\.com\//, '').replace(/\.git$/, '').replace(/\/$/, '');
-  const branch = $('cBranch').value.trim() || 'main';
-  const token = $('cToken').value.trim();
-  if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !token){ toast('Repository (username/repo) aur token dono daalein.', true); return; }
-  cfg = { repo, branch, token };
-  $('connectBtn').disabled = true;
-  try {
-    await loadDrafts();
-    localStorage.setItem(LS_KEY, JSON.stringify(cfg));
+  const repo=$('cRepo').value.trim()
+    .replace(/^https?:\/\/github\.com\//,'').replace(/\.git$/,'').replace(/\/$/,'');
+  const branch=$('cBranch').value.trim()||'main';
+  const token=$('cToken').value.trim();
+  if(!/^[\w.-]+\/[\w.-]+$/.test(repo)||!token){
+    toast('Repository aur GitHub token dono enter karein.',true);return;
+  }
+  cfg={repo,branch,token};
+  busy(true);
+  try{
+    const check=await gh('');
+    if(!check.ok)throw new Error('Repository access failed. Check repository name and token permissions.');
+    await loadAll();
+    localStorage.setItem(LS_KEY,JSON.stringify(cfg));
     showWorkspace(true);
-  } catch (err){
-    toast(err.message, true);
-    setStatus('');
-  } finally { $('connectBtn').disabled = false; }
+    showTab('overview');
+    toast('Connected to Clickdy successfully.');
+  }catch(err){toast(err.message,true);setStatus('');}
+  finally{busy(false);}
 }
 
-$('connectBtn').onclick = connect;
-$('reloadBtn').onclick = async () => { busy(true); try { await loadDrafts(); toast('Refreshed.'); } catch (e){ toast(e.message, true); } finally { busy(false); } };
-$('logoutBtn').onclick = () => {
-  localStorage.removeItem(LS_KEY);
-  cfg = null; drafts = []; current = null;
-  $('cToken').value = '';
-  showWorkspace(false); setStatus('');
+$('connectBtn').onclick=connect;
+$('reloadBtn').onclick=async()=>{
+  busy(true);
+  try{await loadAll();toast('Dashboard refreshed.');}
+  catch(e){toast(e.message,true);}
+  finally{busy(false);}
 };
+$('logoutBtn').onclick=()=>{
+  localStorage.removeItem(LS_KEY);
+  cfg=null;drafts=[];posts=[];current=null;selectedDrafts.clear();
+  $('cToken').value='';
+  showWorkspace(false);setStatus('Not connected');
+};
+$('publishedSearch').addEventListener('input',renderPublishedTable);
+
+document.querySelectorAll('.nav button').forEach(b=>{
+  b.addEventListener('click',()=>showTab(b.dataset.tab));
+});
+document.querySelectorAll('[data-go]').forEach(b=>{
+  b.addEventListener('click',()=>showTab(b.dataset.go));
+});
 
 (async function init(){
-  try { cfg = JSON.parse(localStorage.getItem(LS_KEY) || 'null'); } catch (e){ cfg = null; }
-  if (cfg && cfg.repo && cfg.token){
-    $('cRepo').value = cfg.repo; $('cBranch').value = cfg.branch || 'main';
-    try { await loadDrafts(); showWorkspace(true); }
-    catch (err){ toast(err.message, true); setStatus(''); }
+  try{cfg=JSON.parse(localStorage.getItem(LS_KEY)||'null');}
+  catch(e){cfg=null;}
+  if(cfg&&cfg.repo&&cfg.token){
+    $('cRepo').value=cfg.repo;
+    $('cBranch').value=cfg.branch||'main';
+    try{
+      await loadAll();
+      showWorkspace(true);
+      showTab('overview');
+    }catch(err){
+      toast(err.message,true);setStatus('Connection needs attention');
+    }
   }
 })();
 </script>
