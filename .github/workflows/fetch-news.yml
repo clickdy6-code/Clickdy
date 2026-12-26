@@ -1,39 +1,34 @@
-name: Fetch news drafts
+name: Automatic News Publishing
 
 on:
   schedule:
-    - cron: "0 */2 * * *"   # every 2 hours, 24/7 (change "*/2" to "*/1" for hourly)
-  workflow_dispatch:         # lets you run it manually from the Actions tab
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: fetch-news
+  group: automatic-news-publishing
   cancel-in-progress: false
 
 jobs:
-  fetch:
+  publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Detect news and write drafts
+
+      - name: Fetch and publish eligible news
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # optional backup
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python scripts/fetch_news.py
-      - name: Save drafts to the repo
-        run: |
-          git config user.name "clickdy-news-bot"
-          git config user.email "clickdy-news-bot@users.noreply.github.com"
-          git add drafts data
-          if git diff --cached --quiet; then
-            echo "No new drafts."
-          else
-            git commit -m "chore: new news drafts"
-            git pull --rebase
-            git push
-          fi
+
+      - name: Build public blog pages
+        run: python scripts/build_blog.py
