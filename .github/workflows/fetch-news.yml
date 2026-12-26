@@ -32,3 +32,17 @@ jobs:
 
       - name: Build public blog pages
         run: python scripts/build_blog.py
+
+      - name: Commit published articles and generated pages
+        run: |
+          git config user.name "clickdy-news-bot"
+          git config user.email "clickdy-news-bot@users.noreply.github.com"
+          git add posts data blog sitemap-blog.xml
+
+          if git diff --cached --quiet; then
+            echo "No new articles or generated pages to save."
+          else
+            git commit -m "chore: automatically publish news"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
