@@ -1,0 +1,21 @@
+{
+  "slug": "google-discovers-year-old-linux-anacron-backdoor-4a3ad3",
+  "title": "Google Discovers Year-Old Linux Anacron Backdoor",
+  "excerpt": "Google security researchers found a backdoor in Debian Anacron packages that allows privilege escalation to root.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Google",
+    "Linux",
+    "Debian",
+    "Ubuntu",
+    "Security"
+  ],
+  "body_html": "<p>Security researchers at Google have uncovered a backdoor that was hidden for a year within Debian's Anacron packages. The vulnerability impacts several Linux distributions, including Debian, Ubuntu, and Kali Linux.</p><p>According to the findings, the security flaw allows malicious actors who already have limited access to an affected Linux system to elevate their privileges all the way to root level. This level of access grants complete control over the compromised machine.</p><p>The discovery highlights ongoing threats to widely used open-source software packages. Administrators running the affected Linux distributions are advised to check for updates and apply patches related to the Anacron package to protect their systems from potential privilege escalation attacks.</p>",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "source_published": "2026-12-25T15:21:32+00:00",
+  "created_at": "2026-12-27T07:57:15.147297+00:00",
+  "published_at": "2026-12-25T15:21:32+00:00",
+  "status": "published",
+  "flags": []
+}
