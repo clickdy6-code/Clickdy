@@ -1,0 +1,20 @@
+{
+  "slug": "intruder-accesses-mistral-ai-vibe-sandboxes-b8ecf0",
+  "title": "Intruder Accesses Mistral AI Vibe Sandboxes",
+  "excerpt": "Mistral AI disclosed that an unauthorized individual accessed a limited number of Vibe cloud sandboxes in early November.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Mistral AI",
+    "Cybersecurity",
+    "Data Breach",
+    "Cloud Security"
+  ],
+  "body_html": "<p>French artificial intelligence company Mistral AI recently informed affected customers that an unauthorized individual accessed a limited number of its Vibe sandboxes in early November. These sandboxes function as temporary cloud workspaces designed to run coding and office tasks for the Vibe assistant.</p><p>According to the notifications sent to impacted users, the compromised environments may have contained sensitive customer data depending on the specific tasks performed. This potentially exposed material includes source code sourced from GitHub repositories as well as various files uploaded directly to the Vibe platform.</p><p>Mistral AI has been communicating with those affected to address the incident, though the full extent of the exposure regarding customer code and secrets remains an active issue.</p>",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "source_published": "2026-12-28T04:34:56+00:00",
+  "created_at": "2026-12-28T08:56:49.894069+00:00",
+  "published_at": "2026-12-28T04:34:56+00:00",
+  "status": "published",
+  "flags": []
+}
