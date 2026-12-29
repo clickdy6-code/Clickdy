@@ -1,0 +1,20 @@
+{
+  "slug": "bunkerbuster-linux-kernel-flaw-bypasses-ipv6-firewalls-bed831",
+  "title": "BunkerBuster Linux Kernel Flaw Bypasses IPv6 Firewalls",
+  "excerpt": "A newly demonstrated Linux kernel flaw allows public IPv6 traffic to reach services blocked by firewalls.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Linux",
+    "Cybersecurity",
+    "Vulnerability",
+    "IPv6"
+  ],
+  "body_html": "<p>Security researchers at Ikotas Labs have demonstrated a vulnerability in the Linux kernel that allows traffic from the public IPv6 internet to access services blocked by a server's firewall rules.</p><p>Tracked as CVE-2026-157642 and referred to as BunkerBuster, the flaw enables external traffic to reach restricted services such as SSH.</p><p>According to the demonstration, this issue requires a dedicated patch that is separate from an earlier IPv6 firewall bypass fix that was issued earlier in the month.</p>",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "source_published": "2026-12-29T12:46:39+00:00",
+  "created_at": "2026-12-29T14:06:51.457158+00:00",
+  "published_at": "2026-12-29T12:46:39+00:00",
+  "status": "published",
+  "flags": []
+}

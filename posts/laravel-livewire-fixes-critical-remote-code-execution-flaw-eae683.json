@@ -1,0 +1,21 @@
+{
+  "slug": "laravel-livewire-fixes-critical-remote-code-execution-flaw-eae683",
+  "title": "Laravel Livewire Fixes Critical Remote Code Execution Flaw",
+  "excerpt": "A critical security vulnerability in the Laravel Livewire framework could allow unauthenticated attackers to execute arbitrary PHP code.",
+  "category": "Cybersecurity",
+  "tags": [
+    "Laravel",
+    "Livewire",
+    "Cybersecurity",
+    "Vulnerability",
+    "PHP"
+  ],
+  "body_html": "<p>The development team behind Livewire, a full-stack framework designed for Laravel, has rolled out security patches to address a critical vulnerability. If successfully exploited, this flaw could allow unauthenticated attackers to achieve remote code execution.</p>\n<p>While the security issue does not have an assigned CVE identifier, it is officially tracked under the GitHub Security Advisories identifier GHSA-cj62-77f8-5j8p. According to the advisory, the vulnerability stems from a shortcoming involving the handling of unvalidated external inputs within the framework.</p>\n<p>Administrators and developers utilizing the Livewire framework are strongly advised to apply the available updates as soon as possible to secure their applications against potential exploitation.</p>",
+  "source_name": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "source_published": "2026-12-29T12:31:15+00:00",
+  "created_at": "2026-12-29T14:07:03.016170+00:00",
+  "published_at": "2026-12-29T12:31:15+00:00",
+  "status": "published",
+  "flags": []
+}
