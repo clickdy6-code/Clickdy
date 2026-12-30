@@ -3,37 +3,35 @@
   "brand": "Lenovo",
   "name": "Motorola Signature 27",
   "status": "published",
-  "announced": "2026-11-26",
-  "released": "2026-11-26",
+  "announced": "",
+  "released": "",
   "price": {},
   "images": [],
   "specs": {
-    "Launch": {
-      "Announced / released": "2026-11-26",
-      "Predecessor": "Motorola Signature 26"
-    },
     "Network": {
-      "Technology": "GSM, HSPA, LTE"
+      "Technology": "GSM, HSPA, LTE",
+      "SIM": "eSIM, nanoSIM"
     },
     "Body": {
+      "Form factor": "Slate",
       "Dimensions": "162 x 77 x 8 mm",
       "Weight": "227 g (8.01 oz)"
     },
     "Platform": {
-      "Operating system": "Android 17 up to 7 major Android upgrades",
-      "Chipset": "Snapdragon 8 Elite Extreme Gen 6",
-      "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+      "Operating system": "Android 17",
+      "Chipset": "Qualcomm Snapdragon 8 Elite Extreme Gen 6",
+      "CPU": "2x 5.01 GHz Prime + 3x4.03 GHz Performance + 3x 3.74 GHz Performance",
       "GPU": "Adreno 850"
     },
     "Memory": {
-      "RAM": "12 GB or 16 GB RAM",
-      "Storage": "256 / 512GB"
+      "RAM": "12 GB LPDDR5X, 16 GB LPDDR5X (India only)",
+      "Storage": "256 GB, 512 GB UFS 4.1"
     },
     "Display": {
-      "Display": "6.78 inches"
+      "Display": "6.78 inches Extreme AMOLED Duo (Tandem OLED) LTPO display, 1272 x 2772 (450 ppi), 120Hz refresh rate, Gorilla Glass Ceramic 3"
     },
     "Cameras": {
-      "Rear camera": "50 MP, 200 MP",
+      "Rear camera": "Wide: 50 MP, f/1.6, 24mm (wide), 1/1.28\", 1.22µm, LOFIC, multi-directional PDAF, OIS (3.5˚), Periscope: 200 MP, f/2.6, 66mm (periscope telephoto), 0.5µm, multi-directional PDAF, OIS, 3x optical zoom, Ultrawide: 50 MP, f/2.0, 12mm, 122˚ (ultrawide), 1/2.76\", 0.64µm, PDAF",
       "Front camera": "50 MP, f/1.9, 22mm (wide), 1/2.75\", 0.64µm, PDAF, HDR"
     },
     "Sound": {
@@ -41,7 +39,7 @@
     },
     "Battery": {
       "Battery": "7,000 mAh Li-Po (non-removable)",
-      "Charging": "90W wired, 50W wireless with 5W reverse wireless and 5W reverse wired"
+      "Charging": "90 W wired, 50 W wireless, 5 W reverse wireless and 5 W reverse wired"
     },
     "Connectivity": {
       "Connectivity": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth 7.0, A2DP, LE, GPS, GALILEO, GLONASS, USB Type-C 2.0"
@@ -49,18 +47,21 @@
   },
   "key": {
     "display_in": 6.78,
-    "chipset": "Snapdragon 8 Elite Extreme Gen 6",
+    "display_type": "AMOLED",
+    "refresh_hz": 120,
+    "chipset": "Qualcomm Snapdragon 8 Elite Extreme Gen 6",
     "ram_gb": [
       12,
       16
     ],
     "storage_gb": [
+      256,
       512
     ],
     "main_mp": 50,
-    "cameras": 2,
-    "ois": false,
-    "telephoto": false,
+    "cameras": 3,
+    "ois": true,
+    "telephoto": true,
     "front_mp": 50,
     "battery_mah": 7000,
     "wireless_w": 50,
@@ -69,8 +70,8 @@
     "five_g": false,
     "nfc": false,
     "usb": "USB-C",
-    "weight_g": 227,
-    "year": 2026
+    "esim": true,
+    "weight_g": 227
   },
   "sources": [
     {
@@ -82,8 +83,8 @@
   "variants_note": false,
   "wikipedia": {
     "title": "Motorola Signature 27",
-    "revid": 1385837829
+    "revid": 1392380267
   },
-  "updated": "2026-11-15",
+  "updated": "2026-12-30",
   "auto": true
 }
