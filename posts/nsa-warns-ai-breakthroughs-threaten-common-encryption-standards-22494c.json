@@ -1,0 +1,20 @@
+{
+  "slug": "nsa-warns-ai-breakthroughs-threaten-common-encryption-standards-22494c",
+  "title": "NSA Warns AI Breakthroughs Threaten Common Encryption Standards",
+  "excerpt": "The NSA warns that new mathematical discoveries by AI labs put widely used encryption algorithms, including ECC and DSA, at risk.",
+  "category": "Cybersecurity",
+  "tags": [
+    "NSA",
+    "Cybersecurity",
+    "Encryption",
+    "Artificial Intelligence"
+  ],
+  "body_html": "<p>The US government has issued a warning stating that recent mathematical discoveries from artificial intelligence laboratories have placed several widely used encryption algorithms in danger. According to the alert, these developments threaten cryptographic methods such as elliptic curve cryptography, which is routinely used to secure remote logins, software, and everyday web traffic.</p><p>Alongside elliptic curve cryptography, other methods affected by these mathematical findings include DSA and Diffie-Hellman cryptography. These established cryptographic standards form a foundational layer of digital security across the internet, protecting sensitive data and secure communications globally.</p><p>As these mathematical vulnerabilities come to light, organizations and security professionals will need to evaluate the growing impact of artificial intelligence capabilities on traditional cryptographic security measures and digital infrastructure.</p>",
+  "source_name": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "source_published": "2026-12-30T22:47:28+00:00",
+  "created_at": "2026-12-31T00:43:12.068045+00:00",
+  "published_at": "2026-12-30T22:47:28+00:00",
+  "status": "published",
+  "flags": []
+}
