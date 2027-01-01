@@ -1,4 +1,9 @@
+
+User-agent: *
+Allow: /
+
 Disallow: /admin/
+
 Sitemap: https://clickdy.vercel.app/sitemap.xml
 Sitemap: https://clickdy.vercel.app/sitemap-phones.xml
 Sitemap: https://clickdy.vercel.app/sitemap-blog.xml
